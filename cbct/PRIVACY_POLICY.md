@@ -1,6 +1,6 @@
 # Dental CBCT Studio Privacy Policy
 
-Last updated: November 3, 2026
+Last updated: December 23, 2026
 
 Developer: Sansar Gupta
 Contact: sansargupta10@gmail.com
@@ -11,7 +11,7 @@ Dental CBCT Studio processes the DICOM folders you choose on your device. This i
 
 ## Local storage and retention
 
-The current study and review state are held during your session. Large volumes can use private temporary disk storage. Prepared exports use private temporary files and are cleaned up after use or on a later launch. Temporary file dates are read only to identify stale app-owned export files for cleanup. Closing a study clears its active review state; it does not erase your original files or any files you saved.
+The current study and review state are held during your session. Large volumes can use private temporary disk storage. A study opened from a .zip archive is extracted into a private temporary folder, which is removed when the study is closed or replaced, when the app quits, or on a later launch; the archive itself is not changed. Prepared exports use private temporary files and are cleaned up after use or on a later launch. Temporary file dates are read only to identify stale app-owned export files for cleanup. Closing a study clears its active review state; it does not erase your original files or any files you saved.
 
 The app keeps interface preferences in its own storage on this device: whether the tutorial and each workspace tip have been shown, whether you acknowledged the Implants notice, the segment colors and tooth-numbering convention you choose, and whether recovery copies are enabled. These preferences contain no study, patient, or file information and are not sent anywhere. An optional clinic header for PDF reports is also kept on this device; it contains the text you enter. Recovery-copy contents are stored separately as described below. On a Mac, the system's open and save panels may also remember the last folder and panel size, as they do for other apps.
 
@@ -23,7 +23,7 @@ Keep a recovery copy is off by default. When you turn it on in Viewer Controls, 
 
 Saved states, reviews, images, videos, PDF reports, DICOM captures, and mesh exports are not encrypted by the app and remain wherever you choose to save them. Delete these files in Files or Finder when they are no longer needed. The app cannot delete copies you shared or copies held by another service.
 
-Surface exports contain sensitive anatomy and coordinates. Segmentation and enhancement run locally. Export Enhanced CT preserves available patient and study identity in a processed DICOM copy. It checks free disk space and may leave an incomplete output folder after an interruption. Review and delete exported copies in Files or Finder.
+Surface exports contain sensitive anatomy and coordinates. Label-map exports (NRRD or NIfTI, from Surface Export or Endo) contain the reviewed segmentation voxels and their position in DICOM patient coordinates, without patient demographics; treat them as sensitive too. Segmentation and enhancement run locally. Export Enhanced CT preserves available patient and study identity in a processed DICOM copy. It checks free disk space and may leave an incomplete output folder after an interruption. Review and delete exported copies in Files or Finder.
 
 Export De-identified DICOM writes a copy of the open study with identifying attributes removed or replaced under the DICOM PS3.15 Basic Application Level Confidentiality Profile and with new study, series, image and frame-of-reference identifiers. The copy keeps the pixel values and geometry, so text burned into the image pixels is not removed. You start the export and choose where it is written; the app keeps no record of it. Review the copy before sharing it.
 

@@ -1,6 +1,6 @@
 # Dental CBCT Studio support
 
-Updated December 21, 2026 for the current native iPhone, iPad and Apple-silicon Mac source. Version **2.2 (12)** is on the App Store and contains everything described here except the December 21 fixes. Those are in version **2.3 (13)**, which was submitted for App Review on December 21 and reaches the App Store when it is approved. The marketing version and build number alone do not establish source parity; [STATUS.md](STATUS.md) records the exact build, installation and publication evidence. Updating GitHub or this guide does not update an installed app.
+Updated December 23, 2026. Version **2.3 (13)** is on the App Store and contains everything described here except the additions and fixes listed below under version 2.4. Version **2.4 (14)** was submitted for App Review on December 23 and reaches the App Store when it is approved. Updating this guide does not update an installed app; the version is shown at the top of **Privacy & Licenses** and **Quick Start & Help**.
 
 The current source adds saved views, configurable PDF reports and CSV measurements; unsaved-work prompts and measurement Undo/Redo; arrows and text; Window/Level presets and 3D clipping; editable Endo canal points; model-uncertainty overlays and custom regions; JPEG Lossless import, a series picker and de-identified DICOM export; reviewed USDZ export; Universal/FDI numbers; optional recovery copies; and volume reorientation. The workflows below explain their controls and limits. The app is **not validated for diagnostic use**.
 
@@ -10,13 +10,30 @@ The November 3 changes redesign Media Export around **Image** and **Video**, wri
 
 The November 10–17 changes add moving, zooming and a chosen center of rotation to the Media Export 3D views, with **Ease in and out** and **Frame Crop Box**; keyboard commands that step the arch scout and the cross-section; **Copy Value** for a measurement and **Copy Readouts** in Implants; a brush outline in Labels and Endo; and a Save State, Discard or Cancel prompt when the Mac window is closed with unsaved work. They also fix problems found in four review passes, among them studies refused because their slice positions were written to two decimals, segmentation input at the outermost plane of some scan sizes, a cancelled segmentation that restarted when the Surface Export panel changed, and iPhone and iPad layout problems, and they shorten surface building, label overlays and region import.
 
-The December 21 fixes, in 2.3 (13):
+The December 21 fixes, in version 2.3:
 
 - **Saving:** a canal point placed beyond the edge of the scan no longer stops later saves, and a study saved before segmentation finished gets its arches back when it is reopened. A study holds up to 2,048 measurements, arrows and labels, the most a saved file can store.
 - **Exports:** De-identified DICOM and Enhanced CT can be saved to external drives and accept the same slightly rounded slice directions as import. USDZ surfaces open in the colors the app shows.
 - **Implants:** distances are measured to the closest point of the implant's surface, so they can read slightly closer than in 2.2. Two canals on one side have separate readouts.
 - **iPhone and iPad:** Endo and Implants leave more room for the image, and taps near the zoom buttons register while marking an arch.
 - **Mac:** Return or a click in an image ends text editing, so **⌘Z** undoes the last step in the workspace.
+
+New in version 2.4:
+
+- **Rotated MPR planes:** with **Navigate** active and crosshairs shown, each crosshair line carries a small ring on both sides of the center. Dragging a ring turns the other two planes about the pane you drag in, so a root, an impacted tooth or a condyle can be lined up without resampling the study. The header shows **Oblique** with the tilt, and **Reset Plane Rotation** (also in the Mac View menu) returns to the acquired slices. While planes are rotated, slabs, enhancement previews, segment labels, nerve canal overlays, planned implant outlines and measurements placed on acquired slices are not drawn, except that a pane whose own plane was not turned still shows its acquired slice with that slice's measurements; reports and Media Export slice views keep showing the acquired slices.
+- **Path:** a measuring tool whose points may lie on different slices. Tap points on any MPR slice, scrolling between them; **Undo Point** removes the last one and **Finish**, Return on the Mac, or a second tap on the last point completes it. Two points give a cross-slice distance, more give a length along the path. It is the sum of straight segments between the points placed, not a clinical working length.
+- **.zip studies:** **Open CBCT Study**, drag and drop and Open With accept a `.zip` archive of a DICOM series. The app extracts it into a private temporary folder that it removes when the study is closed or replaced, and never changes the archive. **Save State** then asks where to save; reopen the same `.zip` and open that state file to restore it. Password-protected, split and Deflate64 archives must be extracted first.
+- **Endo canal path proposals and curvature:** **Propose Canal Paths** derives up to six centerline paths from the current pulp mask as editable traces, marked **Automatic** until a point is changed. Each trace shows a bend angle and its tightest radius of curvature. These are geometric readouts of the traced path, not a working length, a curvature class or a recommendation, and every proposal needs checking against the source slices.
+- **3D Segments in Media Export:** the colored segment surfaces chosen in Surface Export can be exported as an image or video, with a **Jaw opacity** slider. **Planned implants** adds implant bodies and schematic crowns; each frame then carries a fixed experimental-visualization notice, and licensed stock crowns are never drawn into an export.
+- **Label maps:** **Export Label Map…** in Surface Export and Endo writes the reviewed masks as one voxel label map (NRRD `.seg.nrrd` or NIfTI `.nii.gz`) with a JSON label table, positioned in DICOM patient coordinates for 3D Slicer and similar tools. It holds no patient demographics but is as sensitive as a surface export.
+
+Version 2.4 also fixes problems found in a review of every feature:
+
+- **Surface Export:** **Fill Between Slices** keeps the shape painted on the slices instead of filling a thin core. **Next Uncertain Region** always stops inside the region.
+- **Implants:** a section at the last slice of the scan is drawn, and an implant or crown stays visible while its size changes. Where surfaces overlap, the distance can read up to about 0.1 mm deeper than in 2.3.
+- **Saved views and reports:** a recalled view also restores panes that were not zoomed, and the measurements CSV opens in Excel with its symbols intact.
+- **iPhone and iPad:** the prompt of a measurement tool leaves the image visible on a sideways iPhone, unavailable buttons look unavailable, and **Save to Files** and **Share** show as soon as a video export finishes.
+- **Speed:** scrolling through slices with Viewer Controls open is lighter, and dental segmentation is shorter.
 
 ## Endo
 
@@ -147,7 +164,7 @@ Review the jaw, tooth, and IAN labels against the source slices, correct them, a
 
 **Show model uncertainty** in **Surface Export → Labels** hatches the recorded voxels where the model's top two classes were closest. **Low**, **Medium** and **High** cover the lowest 5%, 10% and 20% of retained margins; **Next Uncertain Region** moves to the next region. This indicates model ambiguity, not a probability of error or a clinical finding, and is available only while the prediction retains those margins.
 
-**Custom region** lets you paint and erase your own label on slices, then **Fill Between Slices** interpolates between two or more painted slices in the selected plane. Inspect every filled slice: interpolation follows the outlines, not the anatomy. The displayed volume is voxel count × voxel volume. Custom strokes and fills have their own Undo/Redo; their Smooth or Exact surfaces use the same review gate and STL export as other segments. Names and masks are kept in states/reviews and can be identifying; names are not written into STL files or sidecars. Custom regions are not drawn in Media Export.
+**Custom region** lets you paint and erase your own label on slices, then **Fill Between Slices** interpolates between two or more painted slices in the selected plane. Inspect every filled slice: interpolation follows the outlines, not the anatomy. The displayed volume is voxel count × voxel volume. Custom strokes and fills have their own Undo/Redo; their Smooth or Exact surfaces use the same review gate and STL export as other segments. Names and masks are kept in states/reviews and can be identifying; names are not written into STL files or sidecars. In Media Export, custom regions shown in the Segments view are drawn in **3D Segments** and not in the other views.
 
 **Export USDZ…** in the Segments panel saves the export-selected reviewed surfaces in their segment colors as one `.usdz` scaled to meters, optionally with the planned implants and schematic crowns (stock library crowns are never included). It opens in AR Quick Look on iPhone and iPad and in Quick Look on Mac. On iPhone and iPad the export first checks free memory; if the selected surfaces need more than is available, it stops with a message instead of risking the app being closed, so close other apps or export fewer surfaces. The same review gate and privacy notice apply as for STL; the file is a visualization, not a validated model. When **Export USDZ…** is unavailable, the line beneath it says why.
 

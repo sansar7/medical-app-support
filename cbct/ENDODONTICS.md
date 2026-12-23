@@ -213,10 +213,11 @@ performance limits are recorded in [STATUS.md](../STATUS.md).
   at once in Endo, or when Endo is next opened.
   Long enclosed-void traversals check cancellation within the flood, so closing,
   replacement and cancellation can stop that stage before it finishes.
-  `endodontic-summary.json` (schema 5) records the style and each surface's
+  `endodontic-summary.json` (schema 6) records the style and each surface's
   settings, triangle counts and CT-edge refinement (`edgeRefinement`: vertices
   moved and their mean move); its `model` block keeps the model provenance
-  and warnings. The Endo saved state is schema 3. Endo saved states from
+  and warnings, and each canal's `source` (manual, proposed or edited
+  proposal) and `curvature`. The Endo saved state is schema 3. Endo saved states from
   earlier versions (including schema 2, which recorded mirrored inference) are
   rejected as invalid instead of being migrated.
 - Numerical conversion checks compare Core ML against the original PyTorch
@@ -271,3 +272,50 @@ candidate, verification boundaries and per-file review. Its dated October 9
 Endo validation record preserves earlier native tests, example-scan checks,
 visual inspection and limitations; those private-study results were not rerun
 by the October 14 audit.
+
+## Canal path proposals and curvature (December 23, 2026)
+
+- **Propose Canal Paths** (Trace tab) runs `EndodonticCanalProposer` on the
+  current pulp mask: the largest 26-connected pulp piece, its
+  distance-to-boundary field, a chamber seed at the largest inscribed sphere,
+  and centre-seeking paths to the farthest tips. A first path needs 3 mm; each
+  further one needs at least 3 mm and 25% of the longest path outside pulp
+  already claimed. A tip counts only within about 70° of the apical direction,
+  so pulp horns and the far corners of a wide chamber are left out. Up to 6
+  paths, each simplified to at most 24 points no more than 3 mm apart.
+- Two canals that join before the apex are both followed to the shared tip.
+  Two or more canals each start where they leave the chamber. Enclosed holes
+  up to 0.1 mm³ in the mask are ignored.
+- A single path must be clearly longer than the pulp around it is wide: it
+  runs at least 3 mm, 2.4 × the largest inscribed radius and 1.25 × the local
+  width past the widest part, or its whole length is at least 1.75 × the
+  pulp's width at a quarter, half and three quarters of the way. A chamber
+  that the region cut off above its canals therefore gives "No canal path
+  could be proposed" instead of a line across the chamber, while a wide pulp
+  with an open apex is still followed. A single canal starts at a coronal end
+  only when the pulp rises to it, not at the side of a flat chamber. Known
+  limits: a ragged, slab-shaped chamber can still give a path, a canal under
+  about 3 mm below a chamber is refused, and a calcified gap ends a path.
+- The paths are added beside existing traces in one undo step as ordinary
+  `EndodonticCanal`s with `origin` `.automatic`, which becomes
+  `.editedProposal` when a point changes. Paths already in the list are not
+  added twice. Later mask edits do not move them.
+  A pulp edit while a proposal runs discards it. A pulp mask over 2 million
+  voxels is refused. Only the largest connected piece is followed, so a gap
+  in the predicted pulp ends a path there.
+- `EndodonticCanalCurvature` reports, per trace, the bend between its first
+  and last parts (least-squares directions of the first and last 4 mm, or a
+  third of a shorter path) and the tightest radius of curvature (a
+  least-squares fit over a sliding 5 mm window) with its position along the
+  path. A radius above 40 mm, or a path that bends under 10° and stays within
+  0.3 mm of one line, reads "straight". There is no readout below 3 points or
+  4 mm. The windows make the readout steady on voxel steps and on hand-placed
+  points, and they understate short features: on synthetic paths a 2 mm
+  apical hook of 4 mm radius read 12.6 mm, and an 80° arc read a bend of
+  about 45 to 50°. These are geometric readouts of the traced path, never a
+  working length, a curvature class or a recommendation.
+- Before each path is simplified, its points are moved to the centroid of
+  their pulp cross-section (at most one voxel, kept inside the pulp) and
+  smoothed, so a straight root gives collinear points.
+- Checked on synthetic masks only; no real scan or model-predicted mask has
+  been used to validate the proposals.
