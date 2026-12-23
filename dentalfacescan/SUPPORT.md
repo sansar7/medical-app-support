@@ -1,24 +1,28 @@
 # Easy3D Capture Support
 
-Last updated: October 31, 2026
+Last updated: December 23, 2026
 
-Easy3D Capture is an iPhone-only face and object capture app. The current application target requires iOS 27. Both Object and Face modes use rear-camera photogrammetry. Availability depends on the physical iPhone supporting native Object Capture and reconstruction; the app checks both capabilities. Front-camera and Gaussian capture are no longer available. Simulator samples exercise software only. Clinical accuracy and actual exocad interoperability require independent validation; facial capture does not replace an intraoral scanner.
+Easy3D Capture is an iPhone-only face and object capture app. It requires iOS 27. Both Object and Face modes use rear-camera photogrammetry. Availability depends on the physical iPhone supporting native Object Capture and reconstruction; the app checks both capabilities. Front-camera and Gaussian capture are no longer available. Simulator samples exercise software only. Clinical accuracy and actual exocad interoperability require independent validation; facial capture does not replace an intraoral scanner.
 
 ## Development status
 
-Development is paused as of October 31, 2026, with no scheduled update or restart date. These instructions, privacy information and the contact address remain available. Pausing development does not remove scans from your iPhone. Export any scans you need before deleting the app; its private storage is excluded from system backups, and the developer cannot recover lost local files.
+Version 1.1 was prepared in December 2026, during a development pause that began on October 31, 2026. No further update is scheduled. These instructions, privacy information and the contact address remain available. Pausing development does not remove scans from your iPhone. Export any scans you need before deleting the app; its private storage is excluded from system backups, and the developer cannot recover lost local files.
 
 ## Release coverage
 
-This page describes **version 1.0 (13)**, submitted for App Review on October 14, 2026. Build 13 includes optional photograph retention, interrupted-reconstruction retry, unsaved-capture recovery, renaming, thumbnails, model extent, a privacy cover, export corrections and case-label exclusion from exports. Version **1.0 (13)** is available in the [US App Store](https://apps.apple.com/us/app/easy3d-capture/id6821235094), verified against App Store Connect and the public listing on October 31, 2026. Check your installed app’s version/build when applying these instructions. The earlier App Store submission **1.0 (12)**, built from `495b345`, does not include those changes and includes case labels in export manifests, as disclosed below. Earlier development copies may also report 1.0 (12) while using newer source; record their source commit when reporting a problem.
+This page describes **version 1.1 (14)**, submitted for App Review on December 23, 2026, and version **1.0 (13)**, which stays in the [US App Store](https://apps.apple.com/us/app/easy3d-capture/id6821235094) until 1.1 is approved and released. Where it says "build 13", the statement also applies to 1.1 unless noted. Check your installed app’s version and build when applying these instructions.
+
+Version 1.1 adds measuring with a scale check, crop and orient, a surface check, a stone view with standard views, side-by-side comparison, spoken prompts and a hold-still timer for faces, and a validation log. It also corrects small details in exported meshes, lets you retry when saving a finished scan fails, and is in English only. Version 1.0 (13) added optional photograph retention, interrupted-reconstruction retry, unsaved-capture recovery, renaming, thumbnails, model extent, a privacy cover, export corrections and case-label exclusion from exports.
+
+The earlier App Store submission **1.0 (12)**, built from `495b345`, does not include those changes and includes case labels in export manifests, as disclosed below. Earlier development copies may also report 1.0 (12) while using newer source; record their source commit when reporting a problem.
 
 ## Languages
 
-The bundled interface supports English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, Korean, Hindi, Arabic, Indonesian, Turkish, and Vietnamese. Russian is not bundled. Substantial clinical, capture, safety and privacy guidance intentionally remains in English while translation review is pending. This includes many public guide passages, even when navigation and selected instructions appear in your preferred language. English is the primary language; translations may be inaccurate. The **Privacy and storage** view includes this notice. The app follows your system’s preferred supported language or the standard per-app language setting, then falls back to English when no supported preference is available. Relaunch after changing the language. Brazilian Portuguese uses `pt-BR`; Traditional and Simplified Chinese have separate resources.
+Version 1.1 is in English only. On an iPhone set to another language the app appears in English, while numbers, dates and typed lengths follow your region. Scan names you saved earlier are not changed.
 
-Translations are included with the app and work offline. There is no translation account, translation permission, model download, or runtime translation service. Changing the interface language does not translate patient-entered text, saved names, custom labels, or imported records. Arabic uses the system’s right-to-left layout. Technical identifiers, file formats, units, and stored data contracts retain their original meanings.
+Version 1.0 (13) also includes Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, Korean, Hindi, Arabic, Indonesian, Turkish, and Vietnamese, with many clinical, safety and privacy passages in English. Its translations are bundled, work offline and may be inaccurate; English is the primary language.
 
-When reporting a language or layout problem, include the app version, platform, interface language, text size, and the exact label or view. Use fictional data in screenshots. Spoken Siri availability and recognition depend on Apple’s supported languages and device settings.
+When reporting a layout problem, include the app version, iPhone model, interface language, text size, and the exact label or view. Use fictional data in screenshots. Spoken Siri availability and recognition depend on Apple’s supported languages and device settings.
 
 ## Contact
 
@@ -55,6 +59,17 @@ Open a scan, choose **Scan actions → Delete scan**, and confirm to remove its 
 In build 13, a reconstruction that finished but was not yet saved is kept in the protected library on your iPhone, without its case label, until you save or discard it. If saving fails or the app closes first, open the library: the capture appears under **Unsaved captures** with **Save to library** (you can enter the optional label again) and **Discard** (asks for confirmation). Unsaved captures that cannot be opened are reported and their files kept until you choose **Discard damaged captures** there (asks for confirmation) or remove the app. A capture whose save completed before the app closed is not offered again.
 
 If the app closes during saving, a completed local save may be restored automatically when the library opens after at least 24 hours. Recently modified, incomplete, damaged or conflicting saves are preserved rather than replacing an existing scan. If the library reports files it could not open, include the error wording and reproduction steps in a support request; do not email private scan files. This recovery cannot restore files removed from the device.
+
+## Review tools in version 1.1
+
+Open a saved scan and look under **Check and prepare**:
+
+- **Measure and scale check:** tap two points, or zoom in, put a mark under the cross and tap **Place point**. To record a check, choose the reference, type its known length and tap **Save scale check**. The model is never rescaled. A difference between known and measured is a reason to repeat the scan or not to rely on its dimensions.
+- **Crop and orient:** turn the model until it faces you upright and tap **Set as front and upright**. Use the 1°, 5° and 90° steps to level it. Under **Crop**, move each edge inward, or turn on **Remove loose pieces**. **Reset all** and **Save** restore the complete model at any time. Original USDZ is never cropped.
+- **Compare:** choose a second scan. Both turn together at one scale. If they face different ways, set the front on each, or turn **Linked** off, turn one and link again.
+- **Validation log:** records a repeat scan. The checklist button in the library lists and exports all entries.
+
+**Surface check**, above the export options, lists open edges, loose pieces and the average triangle size. **Stone** shows the model without its photograph, with open edges in orange. In Face mode the phone tells the patient when to hold still and when to relax; turn this off with **Spoken prompts for the patient** before opening the camera.
 
 ## Rebuild at higher detail on a Mac
 

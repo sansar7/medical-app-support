@@ -1,16 +1,18 @@
 # Easy3D Capture Privacy Policy
 
-Last updated: October 31, 2026
+Last updated: December 23, 2026
 
 Developer: Sansar Gupta. Contact: [sansargupta10@gmail.com](mailto:sansargupta10@gmail.com).
 
 ## Development status
 
-Development is paused as of October 31, 2026, with no scheduled update or restart date. These instructions, privacy information and the contact address remain available. Pausing development does not remove scans from your iPhone. Export any scans you need before deleting the app; its private storage is excluded from system backups, and the developer cannot recover lost local files.
+Version 1.1 was prepared in December 2026, during a development pause that began on October 31, 2026. No further update is scheduled. These instructions, privacy information and the contact address remain available. Pausing development does not remove scans from your iPhone. Export any scans you need before deleting the app; its private storage is excluded from system backups, and the developer cannot recover lost local files.
 
 ## Release coverage
 
-This policy describes **version 1.0 (13)**, submitted for App Review on October 14, 2026. Build 13 includes optional photograph retention, interrupted-reconstruction retry, unsaved-capture recovery, renaming, thumbnails, a privacy cover and case-label exclusion from exports. Version **1.0 (13)** is available in the [US App Store](https://apps.apple.com/us/app/easy3d-capture/id6821235094), verified against App Store Connect and the public listing on October 31, 2026. Check your installed app’s version/build when applying these instructions. The earlier App Store submission **1.0 (12)**, built from `495b345`, lacks those changes and includes case labels in export manifests, as disclosed below. Earlier development copies may also report 1.0 (12) while using newer source; retain their source commit to identify their behavior.
+This policy describes **version 1.1 (14)**, submitted for App Review on December 23, 2026, and version **1.0 (13)**, which stays in the [US App Store](https://apps.apple.com/us/app/easy3d-capture/id6821235094) until 1.1 is approved and released. Where it says "build 13", the statement also applies to 1.1 unless noted. Check your installed app’s version and build when applying these instructions.
+
+The earlier App Store submission **1.0 (12)**, built from `495b345`, lacks the photograph, recovery, privacy-cover and case-label changes of build 13 and includes case labels in export manifests, as disclosed below. Earlier development copies may also report 1.0 (12) while using newer source; retain their source commit to identify their behavior.
 
 ## Information processed on your iPhone
 
@@ -18,15 +20,19 @@ Easy3D Capture uses rear-camera photographs and native Object Capture processing
 
 The app has no patient account, advertising or tracking SDK, developer-operated scan server, cloud reconstruction service, or automatic scan upload. Capture, reconstruction and local storage occur on the device. The developer does not receive your scans simply because you use the app.
 
+## Added in version 1.1
+
+- A saved scan can also hold scale checks (a known and a measured length, the kind of reference and two points on the model), a crop and orientation, and a record of its own capture: durations, photograph counts, thermal state, memory warnings and the diagnostics text described below. Scale checks, the crop and orientation, and a count of open edges, loose pieces and triangle size are written into OBJ, PLY and STL exports. The capture record is not.
+- An optional **Validation log** holds the entries you make, including any series name and notes you type. It is stored with the scans under the same protection, excluded from backups, and stays when a scan is deleted; delete entries, or all of them, in the log. Exporting it shares those entries, export IDs, device model, iOS version and capture diagnostics. Scan labels, photographs and models are not included. Do not type patient details into it.
+- Spoken prompts use the iPhone's own speech voices. The app does not record sound and does not request the microphone.
+
 ## Device storage and permissions
 
 The app requests camera access for rear-camera captures you initiate in Object or Face mode. It does not offer front-camera capture or Gaussian capture/training. You can revoke access in iPhone Settings. Saved scan storage uses iOS file protection and is excluded from operating-system backups. Protection depends on the device and lock state; it does not prevent screenshots or disclosure from an unlocked device. In build 13, a cover hides the screen when you leave the app, so the App Switcher does not show scans or labels; it does not lock the app or protect an unlocked device in someone else's hands. Keep needed exports before deleting the app.
 
 ## Languages and translation
 
-The interface supports English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, Korean, Hindi, Arabic, Indonesian, Turkish, and Vietnamese. Russian is not bundled. The app follows the supported system language or per-app language setting, with English fallback.
-
-Interface translations are bundled and work offline. The app does not send scans, photographs, case labels, file names or other private content to a translation service. It does not download a translation model. Changing language does not rewrite saved names, stored scan data, measurements or technical export identifiers.
+Version 1.1 is in English only. Version 1.0 (13) also includes 14 bundled translations that work offline. In both versions the app does not send scans, photographs, case labels, file names or other private content to a translation service, and does not rewrite saved names, stored scan data, measurements or technical export identifiers.
 
 ## Exports and sharing
 
