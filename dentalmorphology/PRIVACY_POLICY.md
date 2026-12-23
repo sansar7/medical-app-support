@@ -1,28 +1,30 @@
 # ToothForm: Dental Anatomy 3D Privacy Policy
 
-Last reviewed: October 15, 2026. Data practices are unchanged from October 14, 2026.
+Last reviewed: December 22, 2026. Data practices are unchanged from October 14, 2026: nothing leaves your device. Version 3.0 no longer keeps lighting files on your device (below).
 
 Developer: Sansar Gupta. Contact: sansargupta10@gmail.com.
 
 ## Information ToothForm handles
 
-ToothForm: Dental Anatomy 3D (ToothForm) is an offline educational tooth atlas. Its 3D tooth models, anatomy summaries, study citations, and model credits are bundled with the app. The atlas works without an internet connection; only the optional reference links described below need one. The app does not collect your app data off your device. It has no accounts, advertising, tracking, third-party analytics SDK, crash-reporting SDK, network service, or developer-operated server. We do not sell your app data or use it for advertising.
+ToothForm: Dental Anatomy 3D (ToothForm) is an offline educational tooth atlas. Its 3D tooth models, anatomy summaries, study citations, and model notices are bundled with the app. The atlas works without an internet connection; only the optional reference links described below need one. The app does not collect your app data off your device. It has no accounts, advertising, tracking, third-party analytics SDK, crash-reporting SDK, network service, or developer-operated server. We do not sell your app data or use it for advertising.
 
-The app does not import, open, or store patient records, photographs, scans, or other personal files. It does not request access to the camera, microphone, location, contacts, photo library, or files.
+The app does not import, open, or store patient records, photographs, scans, or other personal files. It does not request access to the camera, microphone, location, contacts, or files, and it never reads your photo library.
+
+Since version 2.0 you can share a picture of the tooth on screen. The app makes the picture on your device and hands it to the system's share sheet, the clipboard or, on a Mac, a drag; it goes only where you send it. If you choose Save Image in the share sheet, iOS asks whether ToothForm may add that one picture to your photo library.
 
 ## Local storage
 
-ToothForm does not save your tooth selections, tissue visibility or opacity, ray-tracing choice, or camera positions after you close a window. Both rendering modes process the bundled models on your device; they do not send geometry, images, or interaction history to a server. Camera recovery and retrying interrupted ray-tracing work also happen entirely on your device and add no data collection or transmission.
+ToothForm does not save your tooth selections, tissue visibility or opacity, ray-tracing choice, or camera positions after you close a window. Since version 2.0 it keeps one preference: the tooth-numbering system you choose (Universal, FDI or Palmer), so that it is the same the next time you open the app. It is stored in the app's own preferences on your device, is not sent anywhere and says nothing about you. Both rendering modes process the bundled models on your device; they do not send geometry, images, or interaction history to a server. Camera recovery and retrying interrupted ray-tracing work also happen entirely on your device and add no data collection or transmission.
 
 The operating system may remember window size and position on a Mac or restore an open scene on iPhone and iPad according to your system settings. Device and computer backups follow your Apple settings.
 
-To start faster, the app keeps a precomputed copy of its built-in studio lighting in its own cache folder; it contains no personal data or interaction history and is rebuilt if removed. Its cache key reflects the built-in lighting, graphics hardware and operating-system version so incompatible cached lighting can be replaced; this information stays on your device.
+Versions up to 2.1 keep precomputed copies of the app's built-in studio lighting, and versions 2.0 to 2.1 also lighting computed for the built-in tooth models, in the app's own cache folder, to start faster. Those files hold only lighting and never leave the device; which of the tooth-model files exist can reflect which teeth and layer choices have been viewed there. Version 3.0 (10) ships that lighting with the app, writes nothing to its cache folder and removes the older files when it starts.
 
-Removing the app from an iPhone or iPad removes its container; removing the app bundle on a Mac may leave system window-restoration state and that lighting cache behind.
+Removing the app from an iPhone or iPad removes its container; removing the app bundle on a Mac may leave its preferences, system window-restoration state and, from versions up to 2.1, those lighting files behind.
 
 ## External references
 
-Sources & credits and the anatomy sections link to published studies, model sources, and license pages. Opening a link uses your browser, and the destination website may receive your IP address and browser request information under its own privacy policy. ToothForm does not attach any app data to those links.
+Sources & credits and the anatomy sections link to published studies; in builds up to 1.0.1 (6), which show third-party scan models, they also link to model sources and license pages. Opening a link uses your browser, and the destination website may receive your IP address and browser request information under its own privacy policy. ToothForm does not attach any app data to those links.
 
 ## Children's privacy
 

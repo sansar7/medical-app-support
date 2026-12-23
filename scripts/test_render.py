@@ -47,18 +47,18 @@ class PublicationTests(unittest.TestCase):
     def toothform_sources(self):
         sources = Path(self.temporary.name) / "sources"
         selected = sources / "DentalMorphology"
-        models = selected / "DentalMorphology/Resources/Models"
+        models = selected / "docs/history/third-party-models"
         models.mkdir(parents=True)
         (selected / "SUPPORT.md").write_text("# ToothForm support\n\nRead [Licensing](LICENSES.md).\n")
         (selected / "PRIVACY_POLICY.md").write_text("# ToothForm privacy\n\nOffline atlas.\n")
         rows = "\n".join(
-            f"| [{name}](DentalMorphology/Resources/Models/{name}) | See notice |"
+            f"| [{name}](docs/history/third-party-models/{name}) | See notice |"
             for name in TOOTHFORM_NOTICES
         )
         (selected / "LICENSES.md").write_text(
             "# ToothForm licensing\n\n| Source | Terms |\n|---|---|\n" + rows + "\n\n"
             "Read [Licensing](LICENSES.md), [private](STATUS.md), "
-            "[extra](DentalMorphology/Resources/Models/SECRET.txt), "
+            "[extra](docs/history/third-party-models/SECRET.txt), "
             "[mesh](DentalMorphology/Resources/Models/tooth.stl), "
             "and [upstream](https://example.com/license).\n"
         )
@@ -220,14 +220,15 @@ class PublicationTests(unittest.TestCase):
             self.assertIn('href="../licenses.html"', html)
             if name in ("ATTRIBUTION.txt", "DUNDEE_ATTRIBUTION.txt", "KATO2009_ATTRIBUTION.txt"):
                 self.assertIn("Historical ", html)
-                self.assertIn("current ToothForm app package", html)
+                self.assertIn("in no ToothForm build on the App Store", html)
             elif name == "DENTAL_SCOPE_CREDITS.txt":
                 self.assertIn("not a dependency inventory for ToothForm", html)
             elif name == "DENTAL_SCOPE_LICENSE.txt":
                 self.assertIn("MIT license covers the Dental Scope software", html)
                 self.assertIn("does not license ToothForm&#x27;s original application code", html)
             else:
-                self.assertIn("Current source-family notice.", html)
+                self.assertIn("Notice for ToothForm 1.0 (5) and 1.0.1 (6)", html)
+                self.assertIn("contains no third-party model", html)
         for page in dest.rglob("*"):
             if page.is_file():
                 self.assertNotIn(b"DO_NOT_PUBLISH_MODEL_SENTINEL", page.read_bytes(), str(page))
