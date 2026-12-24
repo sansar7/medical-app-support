@@ -1,6 +1,6 @@
 # ToothForm: Dental Anatomy 3D Privacy Policy
 
-Last reviewed: December 22, 2026. Data practices are unchanged from October 14, 2026: nothing leaves your device. Version 3.0 no longer keeps lighting files on your device (below).
+Last reviewed: December 24, 2026. Nothing leaves your device, as before. Version 3.1 keeps three more things on it, described below.
 
 Developer: Sansar Gupta. Contact: sansargupta10@gmail.com.
 
@@ -12,9 +12,19 @@ The app does not import, open, or store patient records, photographs, scans, or 
 
 Since version 2.0 you can share a picture of the tooth on screen. The app makes the picture on your device and hands it to the system's share sheet, the clipboard or, on a Mac, a drag; it goes only where you send it. If you choose Save Image in the share sheet, iOS asks whether ToothForm may add that one picture to your photo library.
 
+## New in version 3.1
+
+Version 3.1 keeps three more things on your device, and nothing more leaves it.
+
+- **Open sections.** Which sections of a tooth's details you left open, so that they are open the next time.
+- **The last study.** So that you find a tooth as you left it, the system keeps with each of the app's windows which tooth it showed, the tissues shown and their opacity, the view, and whether occlusal contacts or a second tooth were shown. It stays on your device, says nothing about you, and is replaced as soon as the window shows something else. It goes when the window is closed for good or the app is removed.
+- **The system's search.** The app adds the names, numbers and forms of its 32 teeth to the search index on your device, so that Spotlight finds them. The entries show the numbers of the system you chose (Universal, FDI or Palmer) and hold nothing else about you or your use of the app.
+
+A link that you copy says which tooth is shown and how, and nothing else. Links and shortcuts are answered by the app on the device where they are used.
+
 ## Local storage
 
-ToothForm does not save your tooth selections, tissue visibility or opacity, ray-tracing choice, or camera positions after you close a window. Since version 2.0 it keeps one preference: the tooth-numbering system you choose (Universal, FDI or Palmer), so that it is the same the next time you open the app. It is stored in the app's own preferences on your device, is not sent anywhere and says nothing about you. Both rendering modes process the bundled models on your device; they do not send geometry, images, or interaction history to a server. Camera recovery and retrying interrupted ray-tracing work also happen entirely on your device and add no data collection or transmission.
+ToothForm does not save your tooth selections, tissue visibility or opacity, ray-tracing choice, or camera positions after you close a window for good; until then the system keeps the last study with the window (above). The app keeps two preferences: since version 2.0 the tooth-numbering system you choose (Universal, FDI or Palmer), and since version 3.1 which sections of a tooth's details you left open. They are stored in the app's own preferences on your device, are not sent anywhere and say nothing about you. Both rendering modes process the bundled models on your device; they do not send geometry, images, or interaction history to a server. Camera recovery and retrying interrupted ray-tracing work also happen entirely on your device and add no data collection or transmission.
 
 The operating system may remember window size and position on a Mac or restore an open scene on iPhone and iPad according to your system settings. Device and computer backups follow your Apple settings.
 

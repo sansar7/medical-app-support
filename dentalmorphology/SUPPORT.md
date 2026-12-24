@@ -1,8 +1,13 @@
 # ToothForm: Dental Anatomy 3D Support
 
-Updated December 22, 2026. ToothForm: Dental Anatomy 3D (ToothForm) is an educational 3D tooth atlas for dental students. This page describes version **3.0 (10)**, which was submitted to the App Store on December 22, 2026 and appears there once Apple has approved it. The app's display name and Mac application menu use **ToothForm**.
+Updated December 24, 2026. ToothForm: Dental Anatomy 3D (ToothForm) is an educational 3D tooth atlas for dental students. This page describes version **3.1 (11)**, which appears on the App Store once Apple has approved it. The app's display name and Mac application menu use **ToothForm**.
 
-New in 3.0, and not in earlier versions:
+New in 3.1, and not in earlier versions:
+
+- Sections of a tooth's details that open and close with a tap.
+- The tools under **New in version 3.1** below: a marker of the tooth's sides, neighboring teeth, two teeth side by side, landmarks, occlusion, the section on the model, a five-view sheet, your last tooth restored, and Spotlight, Shortcuts and links.
+
+New in 3.0:
 
 - The third generation of the designed teeth, with crowns, chewing surfaces, roots and pulps designed anew.
 - New rendering: teeth stay sharp while you turn them, and ray tracing is offered from the A13 chip on iPhone and iPad and on every Mac with Apple silicon.
@@ -31,7 +36,7 @@ Right and left in tooth names refer to the patient's anatomical sides, regardles
 
 A rotation glides briefly after you let go, except with Reduce Motion. A tap or click that stops a moving model does not open a tooth. Reset and opening another tooth cancel the previous drag, pinch or trackpad scroll, including its remaining glide. Start a new gesture to move the newly fitted model.
 
-Each of the 32 teeth has enamel, dentin and pulp. Use **Enamel**, **Dentin** and **Pulp** to show or hide each tissue without moving the model; hide enamel and dentin to inspect the pulp chamber and canals. **Tissue opacity**, near the top of a tooth's details, has a slider for each tissue: lower the dentin's opacity, for example, to see the canals inside the root. 0% hides a tissue. A see-through tissue is drawn in the standard view, so with ray tracing on the stage shows the standard view while any shown tissue is below 100% and returns to the ray-traced image at 100%.
+Each of the 32 teeth has enamel, dentin and pulp. Use **Enamel**, **Dentin** and **Pulp** to show or hide each tissue without moving the model; hide enamel and dentin to inspect the pulp chamber and canals. **Tissue opacity**, the first section of a tooth's details, has a slider for each tissue: lower the dentin's opacity, for example, to see the canals inside the root. 0% hides a tissue. A see-through tissue is drawn in the standard view, so with ray tracing on the stage shows the standard view while any shown tissue is below 100% and returns to the ray-traced image at 100%.
 
 On a Mac, **File > New Window** (Command-N) opens another window with its own tooth, layers and camera, for example to look at two teeth side by side.
 
@@ -39,7 +44,7 @@ On a Mac, and on an iPad with a hardware keyboard, the **Atlas** menu lists ever
 
 ## Study tools
 
-These are in version 2.0 and later; everyday names and questions in the search are new in 3.0.
+These are in version 2.0 and later; everyday names and questions in the search came with 3.0. Since 3.1 each section of a tooth's details opens with a tap on its heading.
 
 - **Tooth numbers.** A tooth's details list its Universal, FDI and Palmer numbers (Palmer as typed, for example UR6). Tap one, or use **Tooth Numbering** in the **More** menu (the button with three dots) or the Atlas menu, to choose the system that captions and menus use. The app remembers this choice.
 - **Search and glossary.** The magnifier on the view of all teeth, **Search & Glossary…** in the More menu, and Command-F open a search of teeth, glossary terms and the anatomy text. Type a number in any system (30, FDI 46, LR6), a name ("upper wisdom teeth") or a question ("when does the upper first molar erupt"); Return opens the result when only one is meant. With nothing typed it lists the glossary. In a tooth's anatomy text, terms underlined with dots open their definition.
@@ -47,6 +52,20 @@ These are in version 2.0 and later; everyday names and questions in the search a
 - **Dimensions and development.** **Dimensions** lists the designed tooth's measurements beside two published tables (a carving dimension and a measured average with its range). **Development** lists typical ages of calcification, crown completion, eruption and root completion from one textbook table; other tables differ in places and people vary.
 - **Share a picture.** **Share Picture…** in the More menu (Shift-Command-E) makes a picture of the model as shown, with a caption beneath it that names the tooth and says it is a designed tooth. Share it, copy it (Shift-Command-C copies at once), or drag it out on a Mac. Choosing Save Image on iPhone or iPad asks once for permission to add pictures to your photo library.
 - **Presentation.** **Presentation** in the More menu (Shift-Command-P) fills the window with the model and turns it slowly. **Choose tooth** stays available, the pause button stops the turning, touching, dragging or zooming holds it for a moment, and **Done** or Escape ends the presentation. With Reduce Motion on, the model does not turn.
+
+## New in version 3.1
+
+- **Sections that open and close.** A tooth's details begin as a short list of headings. Tap one to open it and again to close it. The app remembers which sections you left open. Some things open their section for you: the occlusal contacts, a comparison, or a passage you found with the search.
+- **Which side is which.** A small ring at the lower left turns with the tooth and names its mesial, distal, facial and lingual sides. **Orientation Marker** in the **More** menu puts it away.
+- **The next tooth in the same view.** The buttons to the sides of the caption open the neighbouring tooth from the same side, at the same scale and with the same tissues shown (Command-[ and Command-] on a keyboard). Choosing a tooth from the menu still starts afresh.
+- **Two teeth side by side.** **Compare With** in the More menu sets a second tooth beside the open one at the same scale. Turn, move or zoom either and both follow; both always show the same side. Tap a tooth's name to choose another one for its half, and the cross to end the comparison. On iPad, **New Window** in the More menu opens the app in a second window.
+- **Landmarks.** Under **Morphology**, tap a name such as *Cingulum* or *Mesiobuccal groove*: the model turns to the place and marks it. Tap the label to read what the term means, or its cross to remove the mark. A dashed ring means the place is on the far side. The landmarks were placed on the designed teeth by rules that the card states; no dental anatomist has checked them.
+- **Occlusion.** Choose **Tooth** to see where the tooth touches its opponents when the teeth are closed, or **Bite** to see the upper and lower teeth together. Each supporting cusp has one color, on the cusp and where it lands. Below, choose the scheme: cusp–marginal ridge, cusp–fossa or lingualized. Each cusp is shown touching with its tip. Tap a cusp in the list or on the model to pick it out. In **Bite**, the slider closes and opens the teeth. These are ideal contacts from textbooks, placed on designed teeth and not reviewed by an expert; a real bite differs. Contacts during movement are not shown.
+- **Where a section runs.** **Show the cut on the model** draws the section card's cut as a line on the tooth. The drawing marks the heights of contour and, where the cut passes through them, the contact areas.
+- **Five-view sheet.** **Five-View Sheet…** in the More menu, or the button under **Dimensions**, makes one picture of the tooth's five standard views on millimeter paper, to draw or carve from.
+- **Show the pulp** in the endodontic card hides enamel and dentin; the same button shows them again. Diagrams show the canal types the text names.
+- **Where you left off.** When you come back to the app, also after the system has closed it in the background, the tooth you were studying is there again as you left it. **All teeth** takes you back to the arch. On a Mac this depends on the system setting "Close windows when quitting an application": with it on, the app starts with all teeth.
+- **Search, Shortcuts and links.** Type a tooth's name in Spotlight, such as *first molar* or *wisdom tooth*, or its number in the numbering you have chosen, and tap it to open it. In Shortcuts, **Open Tooth** opens one in a view you choose. **Copy Link to This Tooth** in the More menu copies a link that opens the tooth as it is shown, on any device that has ToothForm.
 
 ## iPhone Duo and changing window sizes
 
@@ -88,4 +107,4 @@ Every tooth can be chosen from a list, without using the 3D view. VoiceOver read
 
 ## Privacy
 
-The atlas works offline and sends no app data to the developer. Tooth selections, tissue opacity, ray-tracing choices and camera positions are local to the window; the numbering system you choose is the one preference the app keeps, on your device. Optional web links and support email are covered in the [privacy policy](PRIVACY_POLICY.md).
+The atlas works offline and sends no app data to the developer. Tooth selections, tissue opacity, ray-tracing choices and camera positions are local to the window; the app keeps two preferences on your device, the numbering system you choose and which sections of a tooth's details you left open, and the system keeps the study a window last showed. Optional web links and support email are covered in the [privacy policy](PRIVACY_POLICY.md).
