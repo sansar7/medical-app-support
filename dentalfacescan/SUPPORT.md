@@ -1,16 +1,16 @@
 # Easy3D Capture Support
 
-Last updated: December 23, 2026
+Last updated: December 24, 2026
 
 Easy3D Capture is an iPhone-only face and object capture app. It requires iOS 27. Both Object and Face modes use rear-camera photogrammetry. Availability depends on the physical iPhone supporting native Object Capture and reconstruction; the app checks both capabilities. Front-camera and Gaussian capture are no longer available. Simulator samples exercise software only. Clinical accuracy and actual exocad interoperability require independent validation; facial capture does not replace an intraoral scanner.
 
 ## Development status
 
-Version 1.1 was prepared in December 2026, during a development pause that began on October 31, 2026. No further update is scheduled. These instructions, privacy information and the contact address remain available. Pausing development does not remove scans from your iPhone. Export any scans you need before deleting the app; its private storage is excluded from system backups, and the developer cannot recover lost local files.
+Versions 1.1 and 1.1.1 were prepared in December 2026, during a development pause that began on October 31, 2026. No update after 1.1.1 is scheduled. These instructions, privacy information and the contact address remain available. Pausing development does not remove scans from your iPhone. Export any scans you need before deleting the app; its private storage is excluded from system backups, and the developer cannot recover lost local files.
 
 ## Release coverage
 
-This page describes **version 1.1 (14)**, submitted for App Review on December 23, 2026, and version **1.0 (13)**, which stays in the [US App Store](https://apps.apple.com/us/app/easy3d-capture/id6821235094) until 1.1 is approved and released. Where it says "build 13", the statement also applies to 1.1 unless noted. Check your installed app’s version and build when applying these instructions.
+This page describes **version 1.1 (14)**, released in the [US App Store](https://apps.apple.com/us/app/easy3d-capture/id6821235094) on December 23, 2026, and version **1.0 (13)**, which it replaced. Version **1.1.1 (15)** was submitted for App Review on December 24, 2026; it is the same app with new App Store screenshots, and everything said here about 1.1 also applies to it. Where it says "build 13", the statement also applies to 1.1 unless noted. Check your installed app’s version and build when applying these instructions.
 
 Version 1.1 adds measuring with a scale check, crop and orient, a surface check, a stone view with standard views, side-by-side comparison, spoken prompts and a hold-still timer for faces, and a validation log. It also corrects small details in exported meshes, lets you retry when saving a finished scan fails, and is in English only. Version 1.0 (13) added optional photograph retention, interrupted-reconstruction retry, unsaved-capture recovery, renaming, thumbnails, model extent, a privacy cover, export corrections and case-label exclusion from exports.
 
