@@ -1,48 +1,82 @@
 # Privacy Policy for Enamel
 
-Last updated: September 29, 2026
+Last updated: December 25, 2026
 
 Developer: Sansar Gupta. Contact: sansargupta10@gmail.com.
 
-## Information Enamel handles
+## The short version
 
-Enamel does not collect your app data off your device. There are no accounts, third-party analytics SDKs, advertising, tracking, or Enamel servers. We do not sell your app data or use it for advertising. The procedure guides and glossary are bundled with the app. Search runs on the device.
+Enamel has no account, no advertising, no tracking and no analytics, and it has no server. Nothing you enter in Enamel is sent to the developer. What you save stays on your devices unless you choose to share it, print it, save it to Apple Health or add it to your calendar. We do not sell your data.
 
-## Local storage and deletion
+## Which version this describes
 
-Saved procedures, recently viewed procedure IDs, reminder and last-visit dates, timer state, and preferences are stored in the app's local container. They remain until you change or clear them, or the operating system removes the app's data. Enamel does not provide cloud sync. Operating-system backups and device transfers may include local app data, according to your Apple settings.
+This policy describes the redesigned Enamel, the first version with a My plan tab. Earlier versions, including 1.5.2 (5), have fewer features and store less: saved and recent guides, one reminder, a last-visit date, the current brushing timer and preferences. Earlier versions could also show some interface text in other languages, using text bundled with the app or Apple's translation feature. The version described here is in English only and does not use translation.
 
-In Procedures, open About Enamel to clear saved items or recently viewed history. In Recall, cancel the reminder and clear the last visit separately. In Brushing, reset the timer to clear the current session. Removing the app from an iPhone or iPad removes its container; offloading retains app data. Removing the app bundle on a Mac may leave its local container. Older device backups are managed separately through Apple settings.
+## What Enamel stores on your device
 
-## Automatic language support
+Guides and reading: the guides you save and the last few you opened.
 
-The supported interface languages are English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, Korean, Hindi, Arabic, Indonesian, Turkish, and Vietnamese. Russian is no longer included. Language preference changes display text and direction without translating stored personal information.
+My plan: the treatments you add, their order and status, visit dates, and any notes you write.
 
-Enamel follows your system language. Reviewed common interface translations are bundled with the app. Clinical and educational content without a reviewed bundled translation stays in English. On supported devices, Apple Translation is limited to a small explicit allowlist of nonclinical public interface text, such as feedback controls; patient values, office notes, feedback drafts, saved information and interpolation values are never submitted. Apple may request a language-model download, managed by the operating system. Eligible translated interface text is cached locally; previously cached unreviewed clinical translations are ignored. Original source references and privacy-policy prose remain in English unless a reviewed bundled translation is available. Enamel excludes its translation cache from device backups.
+Questions: the suggested questions you tick and the questions you add yourself.
 
-## Notifications and Live Activities
+Recovery checklists: which checklist you started, the guide it came from, the day of your procedure, the tasks you tick, and the time of the daily check-in.
 
-If you allow notifications, Enamel gives your chosen reminder date to the operating system to schedule a local alert. Notification previews may appear on your Lock Screen according to your settings. The brushing timer can show its state in a Live Activity on supported devices. These features do not send data to an Enamel server. You can turn them off in system settings.
+Brushing: the date, time and length of each session, whether it came from the timer or was added by hand, whether it was in kids mode, and your daily care check-offs. Streaks and stickers are worked out from this history. History older than about 13 months is removed.
 
-## Siri, Shortcuts, and Spotlight
+Reminders: the kind of visit, a title if you write your own, the date, how often it repeats, aligner tray numbers, the names you enter for family members, and past visits.
 
-Enamel makes its bundled educational catalog, including guide text, quick facts, and source references, available to Apple system search and shortcuts. Visible procedure guides and comparison items are associated with their catalog entries so supported Apple features can understand references to onscreen content. When you request a transfer or share action, Apple features can pass the public guide text and its references to the destination you choose. Saved procedures, recently viewed history, reminder dates, and brushing history are not added to Enamel's semantic catalog index. If you use a reminder shortcut, Apple system features can present the reminder date after required authentication. Your use of Apple features, including their processing and retention, is governed by your settings and Apple's privacy terms. Enamel does not upload your history or reminder dates to a developer-operated service.
+Settings: your color flavor, sounds, animations, brushing reminder times, the daily care options you choose, and whether saving to Health is on. Enamel also keeps small technical records, such as when it last updated Spotlight.
 
-## External references
+You may be entering information about your own health or about someone else, including a child. Enamel does not need full names. A first name or a nickname is enough.
 
-Opening a reference uses your browser. The destination website may receive your IP address and browser request information under its own privacy policy. Enamel does not attach your saved items, history, or reminder dates to those links.
+## Where it is stored
+
+On iPhone and iPad, your plan, questions, checklists, brushing history and reminders are kept in a storage area that Enamel shares only with its own widget. The widget reads your brushing history and your color flavor from it. Saved guides, recent guides and most settings are kept in the app's own preferences. On a Mac, everything is kept in the app's own container. Your system's backups and device transfers may include this data, according to your Apple settings. Enamel has no cloud sync of its own.
+
+## Apple Health
+
+Saving to Apple Health is off until you turn it on in brushing settings on your iPhone or iPad, and it needs your permission. When it is on, Enamel writes each finished timer session as toothbrushing time. Brushing you add by hand is not written. Enamel does not read anything from Health. Entries already in Health stay there when you clear Enamel's history or delete the app. You can remove them in the Health app. Health data is handled according to your Apple settings.
+
+## Notifications and widgets
+
+If you allow notifications, Enamel gives your reminders, brushing reminders and recovery check-ins to the operating system, which shows them on your device. A visit reminder says what kind of visit it is. A title you wrote yourself is replaced by the words Dental reminder. Family members' names are left out unless you turn on Names in notifications. Recovery check-ins say only which day it is and never name the procedure. The widget shows whether you have brushed today and your streak, and the brushing timer can appear on the Lock Screen and in the Dynamic Island on supported devices. Anyone who can see your screen can see these. You can turn them off or remove them in system settings.
+
+## Calendar
+
+On iPhone and iPad, Add to Calendar opens Apple's own event screen with the title and time of your reminder filled in. The person's name is left out. You choose the calendar and decide whether to save. Enamel does not read your calendar. An event you save is a separate copy that you change or delete in the Calendar app, and it may sync or be seen by others according to your calendar settings.
+
+## Sharing, PDFs and printing
+
+You can share a guide, a list of questions or your plan as text or a PDF, or print it. A shared or printed plan includes your treatments, visit dates, notes and questions. A guide PDF includes the questions you ticked or added. Enamel makes the document on your device and gives it only to the app, person or printer you choose. The app's own temporary copy of a PDF is deleted after sharing, or the next time you share a PDF if the app was closed first. Once you share a document, the copy is outside Enamel's control. Drawings made in presentation mode are not saved.
+
+## Siri, Shortcuts and Spotlight
+
+Enamel makes its bundled treatment guides, with their references, available to Apple's system search and shortcuts. On supported systems, Siri can know which guide is on your screen. When you ask for a guide to be shared, the public guide text and its references go to the destination you choose. Your saved and recent guides, plan, notes, questions, checklists, brushing history, family members and reminders are not added to Spotlight.
+
+If you ask for your next dental reminder, Siri or Shortcuts can tell you its date and kind after the device has been unlocked. It says who the reminder is for only if Names in notifications is on. Apple's handling of Siri requests follows your settings and Apple's privacy terms.
+
+## How to delete your data
+
+Open Settings in Enamel from the gear button on Home or Learn. There is a separate control for saved guides, recent guides, your plan, your questions, recovery checklists, brushing history, and reminders and family, and one that clears all of them. Clearing cancels the related notifications. Your settings are kept, and so are the technical records described above. If the app ever finds its reminders file damaged, it may keep a copy of that file, which is removed with the app.
+
+Deleting Enamel from an iPhone or iPad removes the data it stored there. Offloading the app keeps the data. Moving the app to the Trash on a Mac may leave its container behind. Copies in older backups, Apple Health, your calendar, and anything you shared are managed separately.
+
+## Links to other websites
+
+Guides link to their references on other websites. Opening a link uses your browser, and that website may receive your IP address and browser information under its own privacy policy. Enamel does not attach anything you saved to a link. Enamel itself makes no network requests to show its content.
 
 ## Children's privacy
 
-Enamel does not collect app data off the device from children or adults. Parents and caregivers should supervise children's use and follow their dentist's advice.
+Kids mode and family reminders are meant to be set up by a parent or caregiver. What is entered stays on the device in the same way as everything else, and Enamel does not collect data from children or adults. Parents and caregivers should supervise children's use and follow their dentist's advice.
 
 ## Apple diagnostics
 
-Apple may share diagnostics and usage statistics according to your sharing settings. Any reports we receive are used to improve reliability. See Apple's App Analytics & Privacy notice (https://www.apple.com/legal/privacy/data/en/app-analytics/).
+Apple may share diagnostics and usage statistics with developers according to your sharing settings. Any reports we receive are used to improve reliability. See Apple's App Analytics & Privacy notice (https://www.apple.com/legal/privacy/data/en/app-analytics/).
 
 ## Support and privacy requests
 
-Contact Sansar Gupta at sansargupta10@gmail.com. If you email us, we receive your email address, message, and any attachments you choose to send; your email provider also handles that correspondence. We use it to respond and investigate the issue, and retain it only as long as needed for those purposes or applicable legal obligations. You may contact the same address to request access, correction, or deletion of correspondence we hold.
+Contact Sansar Gupta at sansargupta10@gmail.com. The feedback form in Enamel only prepares a draft; nothing is sent until you send it from your own email app. If you email us, we receive your email address, message, and any attachments you choose to send; your email provider also handles that correspondence. We use it to respond and investigate the issue, and retain it only as long as needed for those purposes or applicable legal obligations. You may contact the same address to request access, correction, or deletion of correspondence we hold.
 
 Do not send patient identifiers, identifiable clinical screenshots, scans, photographs, or medical records through ordinary support email or public GitHub issues. We cannot retrieve or remotely delete app data stored only on your device.
 

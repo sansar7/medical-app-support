@@ -1,76 +1,164 @@
-# Enamel — Support
+# Enamel support
 
-## Prepared iPhone Duo update
-
-The next source update adapts to the iPhone Duo inner and outer displays. Illustration and overview stay beside the procedure details when the window has enough width. Folding or using larger accessibility text returns the guide to one reading column. Library grids and procedure comparisons continue to adapt to their own available width. On a wide window, such as the unfolded iPhone Duo, Recall shows the reminder calendar beside the reminder status and visit guidance. Guide navigation, saved items, comparisons, brushing and recall remain available through native tabs and toolbars.
-
-The update has not been uploaded or released through App Store Connect. Existing Store builds retain their prior behavior. If reporting a layout issue, include the app version, whether the phone was folded or open, orientation and text-size setting; do not include patient information.
-
-
-Thanks for using **Enamel**, a simple, on-device guide to common dental procedures and care.
-
-If you need help, you're in the right place.
+Enamel is a plain-language guide to dental care for iPhone, iPad and Mac. This page explains how to use it and what to do when something does not work.
 
 ## Contact
 
-The fastest way to get help is by email:
-
 **Email:** sansargupta10@gmail.com
 
-Please include your device model, operating-system version, and Enamel app version so we can help you faster. Please avoid including private dental or medical information.
+Please include your device, its operating-system version and your Enamel version, which is at the top of Settings in the app. Please do not send private dental or medical information.
 
-## Current app features
+## Which version this page describes
 
-The current source includes 27 illustrated procedure guides, 37 glossary definitions, comparison of 2–4 guides with 16 presets, and a separate Dental X-rays guide covering six imaging types. New procedure guides cover braces, clear aligners, inlays, onlays, and gum grafting. The Library's keyword search recognizes procedure aliases and imaging terms; it does not diagnose a condition or recommend treatment.
+This page describes the redesigned Enamel, which has five tabs: Home, Learn, My plan, Brush and Reminders. If your app looks different, you have an earlier version, and some of these features are not in it yet. The App Store shows which version and devices are available now.
 
-Enamel supports iPhone and iPad on iOS/iPadOS 18 or later and Mac through Mac Catalyst on macOS 15 or later. The in-app timer is available on all three; the Live Activity is available only in supported iPhone/iPad environments. Check the App Store listing for the version and platforms currently distributed; repository features can precede a published update.
+Enamel is in English. It needs iOS or iPadOS 18 or macOS 15, or later.
 
-## Frequently Asked Questions
+## Reading guides
 
-**Does the app collect any of my data?**
-Enamel does not collect personal information off your device. Its bundled content and preferences are stored locally; operating-system backups and transfers follow your Apple settings. See our [Privacy Policy](PRIVACY.md) for details.
+**How do I find a guide?**
+Open Learn and search for a treatment, a condition or a word you heard at the dentist. You can also browse by category, or by concern if you have noticed something and want to read about it. The concern lists are reading lists. They do not tell you what you have.
 
-**Do I need an account or internet connection?**
-No. There is no sign-in. Enamel’s bundled procedure guides, comparison, saved items, recall planning, and in-app brushing timer work offline. Apple system features and external source links may require services or connectivity provided by Apple or the linked website.
+**What is in a guide?**
+What the treatment is for, what to expect, benefits, trade-offs, alternatives and sources. Many guides also show what happens at each visit, how to look after yourself afterwards, and how long the result tends to last.
 
-**Where are my saved items and reminders stored?**
-In the local app container. Enamel has no developer-operated server or cloud sync; operating-system backups and transfers may include app data according to your Apple settings. In Procedures, open About Enamel to clear saved items or recent history. Cancel reminders and clear the last visit in Recall; reset the current timer in Brushing. Deleting the app on iPhone/iPad removes its container, while offloading retains it. Removing the Mac app bundle alone may leave its local Catalyst container. Older backups are managed separately.
+**How do I use the questions list?**
+Tick the questions you want to ask and add your own. Tap Share list to send it to yourself or someone else.
 
-**The brushing timer isn't working.**
-Open the Brushing tab, tap Start, and keep Sound on if you want audible quadrant cues while the app is active. Background and Lock Screen sound delivery is not guaranteed. On supported iPhone and iPad environments, Live Activities must be enabled in Settings for the timer to appear on the Lock Screen. Regular notification permission is not required for the brushing timer. Mac Catalyst provides the in-app timer without a Lock Screen Live Activity.
+**How do I stop the moving pictures?**
+Tap the pause button on the picture, or turn off Play animations in guides in Settings. If Reduce Motion is on, they do not start by themselves.
 
-**A dental visit reminder isn't alerting me.**
-Make sure notifications are enabled for Enamel in **Settings → Notifications → Enamel**. Then reopen Enamel so it can reconcile a reminder that was saved while notifications were off.
+**What if I have a dental emergency?**
+Open Learn and tap Dental emergencies for first steps. Enamel cannot call for help. For trouble breathing or swallowing, swelling that spreads toward your eye or neck, or bleeding that will not stop, call your local emergency number or go to an emergency department.
 
-**How do I use Enamel with Siri?**
-Try “Tell me about root canals in Enamel,” “Open crowns in Enamel,” “Read about implants in Enamel,” “Compare dental procedures in Enamel,” “Start brushing with Enamel,” or “When is my dental reminder in Enamel.” In Shortcuts, procedure details and comparisons can select a specific section such as recovery or sources. Siri availability and supported phrasing vary by device, language, region, OS, and Apple settings. The Dental X-rays explainer is available in the Library; it is not one of the procedure entities.
+## My plan
 
-**What can Siri and Spotlight access?**
-Only bundled public procedure information is indexed or transferred as guide text. Current-guide context identifies that public guide. Saved and recent history, last-visit dates, and reminder dates are not indexed; the next-reminder shortcut requires authentication.
+**What is My plan for?**
+It keeps the treatments your dentist recommended in one list. Add a treatment from its guide or with the plus button in My plan. You can change the order, mark each one To do, Booked or Done, and add a visit date and a note.
 
-**Why does Recall show an overdue date or a different suggestion?**
-A past saved reminder remains visible for follow-up. When no reminder is set, the suggested date follows the locally recorded last visit. Recall refreshes its editable suggestion when the stored reminder or last-visit date changes. You choose the reminder date; the suggestion does not determine a clinical recall schedule.
+**Is it my official treatment plan?**
+No. It is a reading list you make for yourself. Your dentist's own plan comes first.
 
-**How does procedure search work?**
-Search matches the bundled guide text, procedure names, aliases, and a reviewed set of common word forms. A match shows where information appears in a guide; it does not identify which treatment is suitable for you. Try a procedure name, a familiar alternate name, or a short phrase. Search and the bundled guides work offline.
+**Will Enamel remind me of a visit date in My plan?**
+No. A date in My plan is only a note. Add a reminder in the Reminders tab if you want an alert.
 
-**Is Enamel a substitute for professional dental advice?**
-No. Enamel is for general educational purposes only. Always consult a licensed dentist or healthcare professional for diagnosis and treatment decisions specific to your situation.
+## Recovery checklists
 
-## Reporting a Problem or Suggesting a Feature
+**How do I start one?**
+Some guides, such as tooth extraction, implant and gum surgery guides, offer a day-by-day recovery checklist. Tap Set up recovery checklist, choose the day of your procedure and decide whether you want a daily check-in. Find it later in My plan.
 
-In Procedures, open **About Enamel → Report a Bug or Request a Feature**. Choose Bug Report, Crash Report, or Feature Request, then describe the issue or idea. For a previous crash, reopen Enamel and describe what happened before it closed unexpectedly.
+**What will the notification say?**
+Only the day, such as "Recovery day 3". It never names your procedure.
 
-**Open Email** prepares a draft addressed to sansargupta10@gmail.com. Review and send it in your email app. If email is unavailable or a report is too long for an email link, use **Copy Report** and **Copy Email Address**. Reports include only your description, the selected category, and the displayed app name, version/build, platform, and operating-system version. No report is sent automatically; no crash logs, files, screenshots, saved guides, history, or reminder dates are attached. Do not include private dental or medical information. A Siri, Spotlight, or other external navigation request waits while the feedback sheet is open so it does not dismiss your draft; the latest request is applied when the sheet closes.
+Your dental team's instructions come before anything in the checklist. If you are worried, call them.
+
+## Reminders
+
+**How do I add one?**
+Open Reminders and tap the plus button. Choose a cleaning, periodontal maintenance, an orthodontic visit, an aligner tray change or your own title. Set the date and how often it repeats. You can keep up to 15.
+
+**Can I add my family?**
+Yes. Tap Family to add up to nine other people. Their names stay out of notifications and Siri unless you turn on Names in notifications.
+
+**How are the suggested dates chosen?**
+They are starting points, not advice. Use the schedule your dentist or orthodontist gave you.
+
+**What happens after a visit?**
+Mark the reminder done. Enamel records the visit under Past visits and, if the reminder repeats, sets the next date counting from that day.
+
+**What happened to my old reminder?**
+When you update from an earlier version, your reminder is carried over as a cleaning reminder and your last visit as a past visit.
+
+**Can I put a visit in my calendar?**
+On iPhone and iPad, open the menu on a reminder and choose Add to Calendar. You choose the calendar and save the event. Changing the reminder later does not change the event. This is not available on the Mac.
+
+**My reminder did not alert me.**
+Check that notifications are on for Enamel in your device's settings, then open Enamel again. Your reminders are saved even while notifications are off. Focus modes can also silence alerts.
+
+## Brushing
+
+**How does the timer work?**
+Open Brush and tap Start. It runs for two minutes, 30 seconds for each part of your mouth. Leaving the Brush tab pauses it. Locking your phone does not.
+
+**What if I brushed without the timer?**
+Tap "I brushed without the timer" on the Brush tab, or use the button on the medium-size Home Screen widget. It counts toward your streak.
+
+**Why does late-night brushing count for the day before?**
+A day in Enamel runs from 4 AM to 4 AM, so brushing after midnight counts for the evening before.
+
+**Can Enamel remind me to brush?**
+Yes. Open Brushing settings and turn on the morning reminder, the evening reminder or both. If you have already brushed in that half of the day, the reminder is meant to stay quiet. If you have not opened Enamel for more than a week, open it once so that all reminders are set again.
+
+**What is kids mode?**
+Kids mode guides a child through each part of the mouth, and brushing earns stickers. Young children need an adult to brush for them or with them. Stickers mark practice, not how clean the teeth are.
+
+**What is daily care?**
+Below the timer are routines such as flossing. Choose what you have, such as braces, aligners, dentures or implants, to add the routines that go with it. Tick what you have done today.
+
+## Apple Health
+
+**How do I save brushing to Health?**
+On iPhone or iPad, open Brushing settings and turn on Save brushing to Health, then allow it. Finished timer sessions are saved as toothbrushing time. Brushing you add by hand is not. Enamel does not read anything from Health. This is not available on the Mac.
+
+**The switch turns itself off.**
+Health is not letting Enamel save. In the Health app, tap your picture, then Apps, then Enamel, and allow it.
+
+**How do I remove entries from Health?**
+Remove them in the Health app. Clearing your history in Enamel does not remove them.
+
+## Widgets and the Lock Screen
+
+**How do I add the widget?**
+Touch and hold your Home Screen or Lock Screen, choose to add a widget, and look for Enamel. It shows today's brushing and your streak.
+
+**The timer does not show on my Lock Screen.**
+Check that Live Activities are on for Enamel in Settings. Widgets and the Lock Screen timer are for iPhone and iPad, not the Mac.
+
+## Sharing and printing
+
+**How do I share or print a guide or my plan?**
+Tap the share button at the top of the guide or plan. You can share a PDF or text, or print. A shared plan includes your notes, visit dates and questions, so check who you are sending it to.
+
+**What does Present do?**
+It shows a guide as large slides, for looking at together with your dentist. The pen draws on the slide. Drawings are not saved.
+
+**On the Mac, how do I save a PDF?**
+Share it as a PDF and choose where to save it.
+
+## Siri and Shortcuts
+
+Try "Tell me about root canals in Enamel," "Open crowns in Enamel," "Start brushing with Enamel," or "When is my dental reminder in Enamel."
+
+In the Shortcuts app, Read Dental Procedure Details can read one part of a guide, such as aftercare, when to call, questions to ask, visit by visit, or how long it lasts. What Siri understands depends on your device, language, region and settings.
+
+## Your data
+
+**Does Enamel collect my data?**
+No. There is no account and nothing you enter is sent to the developer. See the [Privacy Policy](PRIVACY.md).
+
+**How do I delete what I saved?**
+Tap the gear button on Home or Learn to open Settings. Under Your data on this device there is a control for each kind of saved data and one to clear everything. This cannot be undone.
+
+**Does my plan appear on my other devices?**
+No. Enamel does not sync between an iPhone, an iPad and a Mac. Backups and device transfers follow your Apple settings.
+
+**Do I need the internet?**
+No, not to read guides, use your plan, set reminders or brush. Links to sources open in your browser and need a connection.
+
+## Changing how Enamel looks
+
+Open Settings and choose one of six flavors. It changes the accent colors in the app and the widget.
+
+## Is Enamel a substitute for my dentist?
+
+No. Enamel is for general education. It does not diagnose conditions or choose treatment. The guides were checked against the sources they list, and they have not yet been independently clinically reviewed. Ask your dentist about your own care. Enamel and its developer are not liable for decisions made using this information.
+
+## Reporting a problem or suggesting a feature
+
+Open Settings and tap **Report a Bug or Request a Feature**. Choose a type and describe what happened or what you would like. Open Email prepares a draft that you review and send yourself. If email is not available, use Copy Report and Copy Email Address.
+
+The draft has only your description, the type of report, and the app version, platform and operating-system version. Enamel does not attach logs, files, pictures or anything you saved.
 
 ---
 
-_Last updated: September 29, 2026_
-
-## Which language does Enamel use?
-
-Enamel follows the system's preferred supported language automatically. It supports English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, Korean, Hindi, Arabic, Indonesian, Turkish, and Vietnamese. There is no Translate button or in-app language selector. You can also use Apple's per-app language setting where offered.
-
-Common controls, procedure names, onboarding and the educational disclaimer are bundled. Clinical guides, comparisons, glossary definitions and X-ray explanations stay in English unless a reviewed bundled translation is available. This avoids displaying unreviewed machine-generated medical advice. On iOS/iPadOS 18+ and Mac Catalyst 26+, Apple Translation can translate a small explicit set of nonclinical interface text, such as feedback instructions. Apple may request a language-model download; completed eligible translations can be reused offline. Unsupported or unavailable translations retain English. Citation titles, linked websites, Siri/Shortcuts responses and indexed guide exports retain their original language. Confirm treatment details with your dentist.
-
-**Procedures → About Enamel → Language and translations** explains that English is the primary language and that translations into other languages may be inaccurate. If wording is unclear, ask your dentist and report the affected language and screen without private medical information.
+_Last updated: December 25, 2026_
