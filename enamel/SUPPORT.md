@@ -10,14 +10,33 @@ Please include your device, its operating-system version and your Enamel version
 
 ## Which version this page describes
 
-This page describes the redesigned Enamel, which has five tabs: Home, Learn, My plan, Brush and Reminders. If your app looks different, you have an earlier version, and some of these features are not in it yet. The App Store shows which version and devices are available now.
+This page describes version 2.1, which was submitted to the App Store on December 28, 2026 and is available once Apple approves it. Version 2.0 has the same five tabs: Home, Learn, My plan, Brush and Reminders. Where the two differ, this page says so. If your app has no My plan tab, you have an earlier version without many of these features. The App Store shows which version is available now, and Settings in Enamel shows which one you have.
 
 Enamel is in English. It needs iOS or iPadOS 18 or macOS 15, or later.
+
+## New in version 2.1
+
+- Learn has a picture for each category, search understands everyday questions, and you can filter the results by type.
+- Guides and comparisons have a section menu at the top of the screen. The quick facts are labeled anesthesia, visits and recovery.
+- My plan shows your progress. A visit date is kept only when you tap Save.
+- The brushing timer shows which part of the mouth you are in and how long is left in it.
+- Recovery check-ins move to the right hour after you change time zones.
+- Enamel tells you when something could not be saved, for example because the device is full.
+- Kids mode sessions are no longer saved to Apple Health.
 
 ## Reading guides
 
 **How do I find a guide?**
 Open Learn and search for a treatment, a condition or a word you heard at the dentist. You can also browse by category, or by concern if you have noticed something and want to read about it. The concern lists are reading lists. They do not tell you what you have.
+
+**How do I narrow a search?**
+In version 2.1, use the filter above the results to show one type, such as treatments or conditions. A new search shows everything again.
+
+**How do I jump to one part of a guide?**
+In version 2.1, tap the list button at the top right and choose a section, such as Visits, Aftercare or Questions. Comparisons have the same button.
+
+**How do I compare treatments?**
+Open Learn and tap Compare. Choose two to four treatments, or start with a ready-made comparison, then tap Compare side by side.
 
 **What is in a guide?**
 What the treatment is for, what to expect, benefits, trade-offs, alternatives and sources. Many guides also show what happens at each visit, how to look after yourself afterwards, and how long the result tends to last.
@@ -29,12 +48,12 @@ Tick the questions you want to ask and add your own. Tap Share list to send it t
 Tap the pause button on the picture, or turn off Play animations in guides in Settings. If Reduce Motion is on, they do not start by themselves.
 
 **What if I have a dental emergency?**
-Open Learn and tap Dental emergencies for first steps. Enamel cannot call for help. For trouble breathing or swallowing, swelling that spreads toward your eye or neck, or bleeding that will not stop, call your local emergency number or go to an emergency department.
+In version 2.1, tap Emergencies at the top of Home. You can also open Learn and tap Dental emergencies. Both show first steps. Enamel cannot call for help. For trouble breathing or swallowing, swelling that spreads toward your eye or neck, or bleeding that will not stop, call your local emergency number or go to an emergency department.
 
 ## My plan
 
 **What is My plan for?**
-It keeps the treatments your dentist recommended in one list. Add a treatment from its guide or with the plus button in My plan. You can change the order, mark each one To do, Booked or Done, and add a visit date and a note.
+It keeps the treatments your dentist recommended in one list. Add a treatment from its guide or with the plus button in My plan. You can change the order, mark each one To do, Booked or Done, and add a visit date and a note. In version 2.1, tap Add visit date, choose the date and tap Save. The list holds up to 40 treatments.
 
 **Is it my official treatment plan?**
 No. It is a reading list you make for yourself. Your dentist's own plan comes first.
@@ -75,13 +94,19 @@ On iPhone and iPad, open the menu on a reminder and choose Add to Calendar. You 
 **My reminder did not alert me.**
 Check that notifications are on for Enamel in your device's settings, then open Enamel again. Your reminders are saved even while notifications are off. Focus modes can also silence alerts.
 
+**Enamel says notifications are off, but Settings has no notification switch for it.**
+This can happen on a new or restored device, because the switch appears only after Enamel has asked. Open any reminder in Enamel, tap Save, and choose Allow when your device asks.
+
+**A reminder says the alert could not be set.**
+The reminder is saved, and Enamel tries again each time you open it. If the message stays, check that notifications are allowed, then restart your device and open Enamel again.
+
 ## Brushing
 
 **How does the timer work?**
-Open Brush and tap Start. It runs for two minutes, 30 seconds for each part of your mouth. Leaving the Brush tab pauses it. Locking your phone does not.
+Open Brush and tap Start brushing. It runs for two minutes, 30 seconds for each part of your mouth. Leaving the Brush tab pauses it. Locking your phone does not.
 
 **What if I brushed without the timer?**
-Tap "I brushed without the timer" on the Brush tab, or use the button on the medium-size Home Screen widget. It counts toward your streak.
+Tap Log brushing on the Brush tab (in version 2.0, "I brushed without the timer"), or use the button on the medium-size Home Screen widget. It counts toward your streak.
 
 **Why does late-night brushing count for the day before?**
 A day in Enamel runs from 4 AM to 4 AM, so brushing after midnight counts for the evening before.
@@ -93,15 +118,15 @@ Yes. Open Brushing settings and turn on the morning reminder, the evening remind
 Kids mode guides a child through each part of the mouth, and brushing earns stickers. Young children need an adult to brush for them or with them. Stickers mark practice, not how clean the teeth are.
 
 **What is daily care?**
-Below the timer are routines such as flossing. Choose what you have, such as braces, aligners, dentures or implants, to add the routines that go with it. Tick what you have done today.
+Below the timer are routines such as flossing. Tap Customize routines (in version 2.0, "What do you have?") and choose what you have, such as braces, aligners, dentures or implants, to add the routines that go with it. Tick what you have done today.
 
 ## Apple Health
 
 **How do I save brushing to Health?**
-On iPhone or iPad, open Brushing settings and turn on Save brushing to Health, then allow it. Finished timer sessions are saved as toothbrushing time. Brushing you add by hand is not. Enamel does not read anything from Health. This is not available on the Mac.
+On iPhone or iPad, open Brushing settings and turn on Save brushing to Health, then allow it. Finished timer sessions are saved as toothbrushing time. Brushing you add by hand is not, and from version 2.1 kids mode sessions are not either. Enamel does not read anything from Health. This is not available on the Mac.
 
 **The switch turns itself off.**
-Health is not letting Enamel save. In the Health app, tap your picture, then Apps, then Enamel, and allow it.
+Health is not letting Enamel save. In the Health app, tap your picture, then Apps, then Enamel, and allow it. Then turn the switch on again in Enamel.
 
 **How do I remove entries from Health?**
 Remove them in the Health app. Clearing your history in Enamel does not remove them.
@@ -139,6 +164,9 @@ No. There is no account and nothing you enter is sent to the developer. See the 
 **How do I delete what I saved?**
 Tap the gear button on Home or Learn to open Settings. Under Your data on this device there is a control for each kind of saved data and one to clear everything. This cannot be undone.
 
+**Enamel says something could not be saved.**
+Check that your device is unlocked and has free storage, then try again. Enamel puts the list back as it was, so nothing is half saved.
+
 **Does my plan appear on my other devices?**
 No. Enamel does not sync between an iPhone, an iPad and a Mac. Backups and device transfers follow your Apple settings.
 
@@ -161,4 +189,4 @@ The draft has only your description, the type of report, and the app version, pl
 
 ---
 
-_Last updated: December 25, 2026_
+_Last updated: December 28, 2026_
