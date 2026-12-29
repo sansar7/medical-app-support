@@ -3,7 +3,7 @@
 Endo adds a tooth-region source review workflow on Mac, iPhone, and iPad. It uses
 the STSR26 Dataset513 PulpSegPretrain checkpoint requested for this workspace.
 The checkpoint predicts whole-tooth and pulp regions independently. TIPs is not
-part of this implementation. This reference describes the October 26 source,
+part of this implementation. This reference covers the October 26 workflow,
 including canal-point editing, grouped Undo/Redo, canal-distance readouts and
 bounded STL serialization; [STATUS.md](../STATUS.md) records exact verification
 and delivery evidence. The interface and guide text are English only.
@@ -30,6 +30,10 @@ and delivery evidence. The interface and guide text are English only.
    through the points, inserts after the selected point at the crosshair,
    deletes the selected point (also the Delete key on Mac) and removes the
    last point. The 3D view marks the selected point.
+   In the December 28 source, a hollow diamond marks where a segment crosses
+   the current slice when neither endpoint is visible. A dot marks an actual
+   trace point. Diamonds are display aids only. They leave the saved points,
+   point count, length and curvature unchanged.
 6. Review the current result and export separate tooth and pulp STL objects
    with a JSON record of geometry, model provenance, edits, traces, and notes.
 7. Use **Save State** or **Save State Copy** to retain the workspace. Reopening
@@ -311,8 +315,9 @@ by the October 14 audit.
   0.3 mm of one line, reads "straight". There is no readout below 3 points or
   4 mm. The windows make the readout steady on voxel steps and on hand-placed
   points, and they understate short features: on synthetic paths a 2 mm
-  apical hook of 4 mm radius read 12.6 mm, and an 80° arc read a bend of
-  about 45 to 50°. These are geometric readouts of the traced path, never a
+  apical hook of 4 mm radius read 12.6 mm, and an 80° arc of 5 to 8 mm
+  radius read a bend of about 53° (48 to 50° before the December 28, 2026
+  correction of the end-window fit). These are geometric readouts of the traced path, never a
   working length, a curvature class or a recommendation.
 - Before each path is simplified, its points are moved to the centroid of
   their pulp cross-section (at most one voxel, kept inside the pulp) and
