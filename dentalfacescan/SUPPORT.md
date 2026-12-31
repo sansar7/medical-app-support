@@ -15,7 +15,7 @@ This page describes version 1.2, released on December 29, 2026, and later versio
 
 ## Contact
 
-Write to Sansar Gupta at [sansargupta10@gmail.com](mailto:sansargupta10@gmail.com). Include the app version, iPhone or Mac model, iOS or macOS version, whether you chose Object or Face, and the steps that lead to the problem. Do not send face scans, photographs of people, or names from your scan labels.
+Write to Chris Gupta at [sansargupta10@gmail.com](mailto:sansargupta10@gmail.com). Include the app version, iPhone or Mac model, iOS or macOS version, whether you chose Object or Face, and the steps that lead to the problem. Do not send face scans, photographs of people, or names from your scan labels.
 
 ## Check your older scale checks
 
@@ -65,9 +65,10 @@ Before you open the camera, turn on **Keep photographs for Mac reconstruction**.
 
 **With Easy3D Capture for Mac** (version 1.3 or later, once it is available in the Mac App Store):
 
-- Copy the ZIP to the Mac. Drop it, or the folder you unzipped it to, on the window, or press Command-O. The app checks every photograph first.
+- Copy the ZIP to the Mac. Drop it, or the folder you unzipped it to, on the window or on the app's Dock icon, or press Command-O. The app checks every photograph first.
 - Choose a detail level and press **Build model**. Full detail can take from several minutes to much longer, depending on the Mac and the number of photographs. You can cancel at any time.
-- Look at the model size and the surface counts, then press Command-S. The app saves OBJ, PLY and STL in millimetres and a USDZ, and never replaces a file you already have.
+- Look at the finished model before you save it. Drag to turn it, hold Shift while dragging to move it, and pinch or use the buttons to zoom. **Stone** hides the photographs and marks open borders in orange.
+- Check the model size and the surface counts, then press Command-S. The app saves OBJ, PLY and STL in millimetres and a USDZ, and never replaces a file you already have.
 - The new model has its own position. Crop, orientation and scale checks from the iPhone are not applied to it.
 - The working copy of the photographs is removed when you choose **Remove from this Mac** or quit. Your own ZIP or folder is not touched.
 

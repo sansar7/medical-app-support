@@ -2,7 +2,7 @@
 
 Last updated: December 31, 2026
 
-Developer: Sansar Gupta, listed on the App Store as Chris Gupta. Contact: [sansargupta10@gmail.com](mailto:sansargupta10@gmail.com).
+Developer: Chris Gupta. Contact: [sansargupta10@gmail.com](mailto:sansargupta10@gmail.com).
 
 ## The short version
 

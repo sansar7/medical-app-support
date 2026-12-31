@@ -2,7 +2,7 @@
 
 Last updated: December 31, 2026
 
-These terms are between you and Sansar Gupta, the developer, who is listed on the App Store as Chris Gupta. They add to Apple's standard license agreement for apps, which also applies. Where the two differ, these terms apply as far as the law allows. Apple is not a party to them and is not responsible for this app.
+These terms are between you and Chris Gupta, the developer. They add to Apple's standard license agreement for apps, which also applies. Where the two differ, these terms apply as far as the law allows. Apple is not a party to them and is not responsible for this app.
 
 ## What the app is for
 
