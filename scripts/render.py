@@ -33,6 +33,10 @@ style='''*{box-sizing:border-box}body{margin:0;background:#f6faf9;color:#183630;
 table_style = '.table-scroll{overflow-x:auto;margin:1.5rem 0}table{width:100%;border-collapse:collapse;font-size:.95em}th,td{border:1px solid #8ba9a1;padding:10px 12px;text-align:left;vertical-align:top}th{font-weight:600}td:first-child{min-width:8rem}'
 notice_style = '.source-notice{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace}'
 
+# Easy3D Capture is a general-purpose app with its own pages (its Site folder). They are copied unchanged,
+# without this site's navigation and footer, and the app is not listed among the dental apps.
+standalone = {'dentalfacescan': ('index.html', 'privacy.html', 'terms.html')}
+
 def public_link(match, app=None):
  label, target = match[1], match[2]
  routes = {'PRIVACY_POLICY.md':'privacy.html', 'PRIVACY.md':'privacy.html', 'SUPPORT.md':'./', 'LOCALIZATION.md':'../languages.html', 'docs/LANGUAGES.md':'../languages.html', 'docs/LOCALIZATION.md':'../languages.html', 'Docs/LOCALIZATION.md':'../languages.html', 'docs/ENDODONTICS.md':'endodontics.html'}
@@ -87,6 +91,13 @@ def page(title,body,nav,extra_style=''):
 manifest={}
 for slug,name,repo in apps:
  dest=output/slug;dest.mkdir(exist_ok=True)
+ if slug in standalone:
+  copied=base and (not args.app or slug in args.app)
+  for source in ('PRIVACY_POLICY.md','SUPPORT.md','TERMS.md'):
+   if copied:(dest/source).write_bytes((base/repo/source).read_bytes())
+   manifest[slug+'/'+source]=hashlib.sha256((dest/source).read_bytes()).hexdigest()
+  for filename in standalone[slug] if copied else ():(dest/filename).write_bytes((base/repo/'Site'/filename).read_bytes())
+  continue
  nav='<a href="../">All apps</a><a href="./">Support</a><a href="privacy.html">Privacy policy</a><a href="../languages.html">Languages</a>'
  refresh = base and (not args.app or slug in args.app)
  licensing_source = (base/repo/'LICENSES.md') if refresh else dest/'LICENSES.md'
@@ -130,7 +141,7 @@ for source, filename, title in cbct_guides:
   (output/'cbct'/source).write_text(guide_text)
   manifest['cbct/'+source] = hashlib.sha256(guide_source.read_bytes()).hexdigest()
   (output/'cbct'/filename).write_text(page('Dental CBCT Studio — '+title, markdown(guide_text, 'cbct'), '<a href="../">All apps</a><a href="./">CBCT support</a><a href="privacy.html">Privacy policy</a>'))
-body='<h1>Dental app support</h1><p>Privacy policies, help, and contact information for apps by Sansar Gupta.</p><ul>'+''.join(f'<li><a href="{slug}/">{name} support</a> · <a href="{slug}/privacy.html">Privacy policy</a></li>' for slug,name,_ in apps)+'</ul><p>For urgent clinical needs, use your established clinical protocols and local emergency services. This site provides software support.</p>'
+body='<h1>Dental app support</h1><p>Privacy policies, help, and contact information for apps by Sansar Gupta.</p><ul>'+''.join(f'<li><a href="{slug}/">{name} support</a> · <a href="{slug}/privacy.html">Privacy policy</a></li>' for slug,name,_ in apps if slug not in standalone)+'</ul><p>For urgent clinical needs, use your established clinical protocols and local emergency services. This site provides software support.</p>'
 body += '<p><a href="languages.html">Language support across the apps and website</a></p>'
 (output/'index.html').write_text(page('Dental app support',body,''))
 language_body = '''<h1>Language support</h1><p>Dental CBCT Studio supports English only in builds made from the October 26, 2026 source or later. Its interface, help, privacy policy and report text are bundled in English. Earlier installed or App Store builds can still contain the previous language resources.</p><p><strong>Easy3D Capture</strong> is English only from version 1.1. Version 1.0 supports the 15 languages listed below.</p><p>The updated source for Dental 3D, Denthesia, Enamel, Casebook, and the Denthesia website shares 15 interface languages: English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, Korean, Hindi, Arabic, Indonesian, Turkish, and Vietnamese. Russian is removed from this set.</p><p>Language support is available in builds containing the new language resources. Older App Store installations can have earlier coverage. Publishing source and support documents does not update an installed app or establish an App Store release.</p><p>ToothForm: Dental Anatomy 3D and the local Foundry Call Studio prototype are currently available in English only. Foundry Call Studio development was paused on October 31, 2026. It remains a fictional practice-call prototype and is not connected to clinic phones or patient records.</p><h2>Changing language</h2><p>Multilingual native apps follow the operating system's supported-language preferences and per-app language setting when available. The website follows the browser's ordered language preferences. Reopen the app or browser when needed. There is no separate translation button. Unsupported preferences try the next supported language, then English.</p><h2>Coverage and offline use</h2><p>Core controls are bundled. Enamel and native Denthesia may use Apple's on-device Translation framework only for a small allowlist of public nonclinical interface text on supported systems; Apple can request a language-model download. Clinical text needs a bundled reviewed translation or remains in English, and unreviewed older clinical translation caches are ignored. Availability varies by platform and language pair. Other native apps and the website use bundled resources. Some instructions and clinical reference passages deliberately remain in English when a reliable reviewed translation is unavailable.</p><h2>Privacy and accuracy</h2><p>Language changes do not translate patient names, private notes, custom templates, filenames, scan data, geometry, or stored records. Numeric values, units, clinical calculations, stable identifiers, and original references remain protected. Translation review and layout tests do not establish independent clinical validation. Follow each app's privacy policy for storage and optional system services.</p><h2>Reporting a translation issue</h2><p>Include the app version, device, operating system or browser, selected language and region, screen name, and the original app-authored wording. A redacted screenshot can help. Do not send patient information, private notes, clinical images, or scan files through ordinary support email.</p>'''
