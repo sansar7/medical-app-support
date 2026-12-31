@@ -19,7 +19,7 @@ Apply runs through `ViewerModel.openStudy` with an acquisition loader and a tran
 
 Only a completed replacement calls `install` and removes work anchored to the old grid. Display settings and the window (window, inversion, brightness, gamma, slabs, projections, surface style and detail, volume preset and opacity, crosshairs, canals, an operator-set bone threshold, enhancement options and the workspace) are carried over; slice indices and viewports start centred on the new grid. Successful Apply and Reset remain unsaved changes.
 
-Apply shows a confirmation naming what the new grid removes: measurements, canal traces, arches, dental segmentation with its edits and reviews, Endo work and the implant plan. Cancel changes nothing. Reset to Source reads the acquisition again through the same path, without applying the folder's saved state.
+Apply shows a confirmation naming what the new grid removes: measurements, canal traces, arches, dental segmentation with its edits and reviews, Endo work and the implant layout. Cancel changes nothing. Reset to Source reads the acquisition again through the same path, without applying the folder's saved state.
 
 ## Save State
 

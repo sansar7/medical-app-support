@@ -13,7 +13,16 @@ and delivery evidence. The interface and guide text are English only.
 1. Open the original DICOM study and choose **Endo** (Command-5 on Mac).
 2. Align the crosshairs on the tooth, set the target, and enter a tooth identifier.
    Adjust the region to include the tooth. The target is manually localized;
-   the app does not assign or verify a tooth number.
+   the app does not assign or verify a tooth number. The region is a cube of
+   18 to 36 mm with at most 16 million voxels. On a scan too fine for a cube
+   of the chosen size (below about 0.096 mm at the default 24 mm), the region
+   keeps its length along the scan axis nearest superior-inferior and narrows
+   across it, to 15 mm at the least: 18 mm across by 24 mm long at 0.08 mm,
+   where it used to shrink to a 20 mm cube, shorter than many teeth. The
+   Target tab then states both sizes. A tooth lying across that axis has less
+   room than in the cube; choosing a size whose cube fits gives the cube
+   again. (Since December 30, 2026; checked by tests only, since no example
+   scan is finer than 0.11 mm.)
 3. Run **Segment Tooth & Pulp**. The bundled Core ML model runs locally.
 4. Compare the colored masks with axial, coronal and sagittal slices of the
    current unenhanced study grid. Optional Super Resolution and Metal Artifact Reduction apply while
@@ -143,47 +152,111 @@ performance limits are recorded in [STATUS.md](../STATUS.md).
      and neighbouring teeth.
   2. That piece's bounding box plus 2 mm is cropped, normalized on its own and
      predicted again, like the upstream crop. The piece at the target is kept.
+     **A crop that labels nothing at the target is predicted once more,
+     centred on the target** (since December 30, 2026; step 1's crop too).
+     The model labels the tooth its crop frames. A crop that holds two narrow
+     teeth, lower incisors above all, can label only the other one, and the
+     piece nearest the target was then the neighbouring tooth. The second
+     prediction is 12 mm wide (left–right and anterior–posterior) around the
+     target, with the first crop's own height. When it labels the target with
+     a tooth-sized piece (25 mm³), that piece is the tooth, whatever was held
+     before. When it does not, a tooth that already holds the target is kept
+     rather than exchanged for a piece of another tooth (a piece that holds
+     at least 80% of it is the same tooth and replaces it), and otherwise
+     the piece within 3 mm is taken as before. A crop that labels a
+     tooth-sized piece within 1 mm of the target is not predicted again: the
+     target is on that tooth's edge or in a small gap in it, and a 12 mm
+     crop would cut a molar. No crop is predicted
+     twice. On public scans with reference masks the result was mostly a neighbouring tooth for 24 of 509 teeth before this and for 3 after; 22 of the 24 were lower incisors, nearly one lower incisor in four
+     ([benchmark](history/SEGMENTATION_BENCHMARK_2026-12-30.md)).
   3. Step 2 repeats until the crop stops changing (up to six crops; most
-     teeth settle after one or two). This
-     separates a neighbour that the first pass merged and regrows a root an
-     earlier crop cut.
+     teeth settle after one or two). This separates a neighbour that the first
+     pass merged and regrows a root an earlier crop cut. Once already in
+     tight-crop refinement (`passIndex >= 1`), an isolated single tooth (`<=
+     500 mm³`) that underwent no split and kept its horizontal width refuses a
+     pass that merely loses `3...14` slices of height and `10–32%` of volume.
   4. After every pass, teeth joined at a contact are separated by eroding the
      piece up to 1.8 mm until it falls apart into tooth-sized parts (at least
-     25 mm³). Each voxel then goes back to the part it reaches first, and the
-     part at the target is kept. A single tooth whose thin roots erode first
-     stays whole.
-  5. An opposing crown joined where the teeth bite together touches over too
-     broad an area for erosion. When the piece holds a second pulp chamber (a
-     predicted pulp piece of at least 2 mm³ besides the target's), the app
-     finds the cheapest surface separating the two pulps (a minimum cut).
-     Cutting through a voxel costs more the brighter it is, from the target
-     pulp's level up to the tooth's median, so the cut follows the darker seam
-     where the crowns meet and crosses enamel only at real contacts. The far
-     side is removed only when the cut ran mostly through that seam (mean cost
-     at most half that of tooth tissue), holds at least 25 mm³ and lies on the
-     target's occlusal side. The occlusal side is where the target pulp is
-     widest, because the chamber sits in the crown. A cut that would keep the
-     other tooth and drop the target is refused. A part removed this way stays
-     removed in later passes, so a tighter crop that no longer holds the
-     opposing pulp cannot merge that crown back. A multi-rooted tooth stays
-     whole: its canal fragments are small, lie on the apical side, and a cut
-     to them runs through dentin. *(Since October 15, 2026.)*
+     25 mm³); if no classical split occurs across all erosions, narrower eroded
+     cores (`>= 3.1 mm³`) whose regrown parts both reach `75 mm³`, overlap by
+     at least `55%` in height and stand at least `3 mm` (`> 1.2 × |Δz|`) apart
+     laterally across the arch also separate crowded incisors and premolars.
+     Each voxel then goes back to the part it reaches first, and the part at
+     the target is kept. A single tooth whose thin roots erode first stays
+     whole.
+  5. An opposing or adjacent crown joined over too broad an area for erosion is
+     separated by a minimum cut when the piece holds a second pulp chamber (a
+     predicted pulp piece of at least 2 mm³ besides the target's, excluding
+     dark beam-hardening voids encased in hyperdense metal crowns). Cutting
+     through a voxel costs more the brighter it is, from the target pulp's
+     level (or the 2nd-percentile dark border on strictly occlusal bites over
+     obturated root-canal fillings) up to the tooth's median, so the cut
+     follows the darker seam where the crowns meet. The far side is removed
+     when it meets the standard occlusal seam rule (`mean <= 0.5`, `>= 25 mm³`,
+     `>= 3 mm` occlusal offset), the clenched-molar enamel-on-enamel rule
+     (`mean <= 0.78`, opposing chamber `>= 10.8 mm³`, `>= 7.2 mm` directly
+     occlusal with `offset >= 2.5 × lateral`, removed share `22–72%`), or—with
+     a coronal spine pinned above the target chamber—a dark interproximal
+     lateral seam between two natural pulps at least `5.85 mm` apart in a
+     multi-tooth block (`>= 648 mm³`, `mean <= 0.22`, keeping `>= 65%` of the
+     target's coronal column). A cut that would drop the target is refused, and
+     a part removed by an accepted seam cut stays removed in later passes. A
+     multi-rooted tooth stays whole. *(Since October 15, 2026; expanded
+     December 30, 2026 — [refinement](history/SEGMENTATION_REFINEMENT_2026-12-30.md).)*
   6. Pulp is kept only inside the kept tooth and closed once with a
      six-connected closing, as upstream `06_postprocess_pulp_connectivity.py`
      does.
-  7. Everything else the first pass predicted is removed, and the review
-     warning reports its volume. When no tooth lies near the target, the
-     result is empty and the review asks you to center the target on the tooth.
+  7. Everything else a pass predicted is removed, and the review warning
+     reports its volume. Since December 30, 2026 that volume includes pieces
+     that only a later pass predicted; before, only the first pass counted.
+     When no tooth lies near the target, the result is empty and the review
+     asks you to center the target on the tooth.
 - **Source resolution.** The blended logits are linearly resampled to the
   scan's own voxels and then thresholded, as nnU-Net exports a prediction.
   Boundaries therefore fall between model voxels instead of on the 0.3 mm grid
   faces. The interpolation stays within one model voxel of the kept tooth and
-  pulp, and only the source piece that overlaps the model-grid tooth is kept.
-  Where a neighbour or opposing crown was cut away in the final pass, the
-  boundary stays at the cut instead of reaching back into the removed side.
-  Pulp specks under 0.1 mm³ (about four model voxels) that the resampling
-  leaves return to tooth; every larger pulp piece is kept. This does not add
-  anatomical detail the model did not predict.
+  pulp, and the 26-connected source piece overlapping the model-grid tooth most
+  (plus any diagonally stepping apical root tip carrying resolved pulp, with a
+  1-voxel tooth coat around promoted whole-cell pulp inside `toothNear`) is
+  kept. Where a neighbour or opposing crown was cut away in the final pass, the
+  boundary stays at the cut instead of reaching back into the removed side, and
+  if a 12 mm target-centred retry crop was the final box and clipped tooth or
+  pulp on an internal X/Y face inside the ROI, the boundary-touch warning fires
+  as well. This does not add anatomical detail the model did not predict.
+- **Thin pulp is kept through the resampling (since December 30, 2026).**
+  Interpolating the logits loses a thin canal. One model voxel of weak pulp
+  between strongly negative neighbours resamples to a thread narrower than a
+  source voxel, and where the canal steps diagonally on the model grid it
+  resamples to nothing; the pieces left over were then small enough to be
+  returned to tooth as specks. Now thin pulp the model *resolved* is kept. A
+  model-grid pulp piece of at least four voxels (0.1 mm³), counted with
+  diagonal neighbours, is resolved. Where it is one model voxel thick (along
+  a grid axis neither neighbour is pulp: a narrow canal or an isthmus), a
+  voxel left with less than a quarter of its own source voxels as pulp is
+  kept whole. And a resolved piece is kept in one piece: a model voxel whose
+  source voxels fell into two pieces, two neighbouring model voxels whose
+  source voxels share no piece, and a model voxel left with none that lies
+  between two pieces are kept whole, and the check repeats. A chamber's wall
+  keeps its interpolated position, and pulp never extends beyond the
+  interpolated mask and the model's own voxels together. Limits: where a scan
+  axis is coarser than 0.3 mm, or the scan is oblique, neighbouring model
+  voxels need not have touching source voxels, so a piece can still come
+  apart; and the step that keeps only the tooth piece at the target can
+  still drop the end of a root that resampled into a separate tooth piece,
+  with its pulp. Specks are now pieces under 0.1 mm³ that hold no resolved
+  model voxel; they return to tooth and the review reports how many.
+  Far fewer of the model's own pulp voxels are lost in the mapping, and the
+  pulp reaches slightly nearer the root's end ([record](history/SEGMENTATION_FIXES_2026-12-30.md)).
+  This is about keeping the model's prediction. It does not show that the
+  prediction is right.
+- **Review notes (since December 30, 2026).** Besides the volume removed
+  outside the target tooth, the review lists the number of pulp specks
+  returned to tooth, and says when the predicted pulp is in two or more
+  separate pieces (diagonal neighbours count as joined), so the slices
+  between them can be checked. It is a prompt to look,
+  not a finding: a calcified stretch, a missed canal and a wrong prediction
+  all look the same here. The note is fixed when the prediction is made and
+  does not follow later edits.
 - Every editing pane uses one unenhanced current-grid slice, independent of MPR slab
   thickness or image-enhancement previews. Navigation previews use a separate
   display layer; segmentation, mask edits, traces, 3D surfaces, and exports retain
@@ -280,7 +353,7 @@ by the October 14 audit.
 ## Canal path proposals and curvature (December 23, 2026)
 
 - **Propose Canal Paths** (Trace tab) runs `EndodonticCanalProposer` on the
-  current pulp mask: the largest 26-connected pulp piece, its
+  current pulp mask. For the largest 26-connected pulp piece it uses the
   distance-to-boundary field, a chamber seed at the largest inscribed sphere,
   and centre-seeking paths to the farthest tips. A first path needs 3 mm; each
   further one needs at least 3 mm and 25% of the longest path outside pulp
@@ -305,8 +378,22 @@ by the October 14 audit.
   `.editedProposal` when a point changes. Paths already in the list are not
   added twice. Later mask edits do not move them.
   A pulp edit while a proposal runs discards it. A pulp mask over 2 million
-  voxels is refused. Only the largest connected piece is followed, so a gap
-  in the predicted pulp ends a path there.
+  voxels is refused. Pieces are never joined, so a gap in the predicted pulp
+  ends a path there.
+- Pulp pieces separate from the largest one are searched the same way, the
+  largest first, after the largest piece's own paths and within the same limit
+  of 6. A separate piece takes the largest piece's apical direction or, when
+  that piece gave no path (a compact chamber), the direction from the
+  chamber's widest point to the separate piece's centroid. Its path must also
+  run within about 70° of that direction from end to end, so a sideways
+  fragment is left out. Such a trace is named, for example, "Canal 3 (separate
+  pulp piece)" and keeps the origin `.automatic`; the notice says that the gap
+  was not traced. Pulp in pieces that gave no path is reported by volume.
+  Known limits: beside a compact chamber the direction comes from the piece's
+  position alone, so a long fragment beside or above the chamber can give a
+  path; and when the largest piece gives a path that is not a canal (one
+  across a box-shaped chamber, for example), its direction is reused, so
+  real detached roots can be left out and counted as not followed.
 - `EndodonticCanalCurvature` reports, per trace, the bend between its first
   and last parts (least-squares directions of the first and last 4 mm, or a
   third of a shorter path) and the tightest radius of curvature (a
