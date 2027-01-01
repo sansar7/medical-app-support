@@ -157,32 +157,60 @@ class PublicationTests(unittest.TestCase):
         docs = selected / "docs"
         docs.mkdir(parents=True)
         (selected / "SUPPORT.md").write_text(
-            "# CBCT support\n\nRead [Endo](docs/ENDODONTICS.md) and "
+            "# CBCT support\n\nRead [Terms](TERMS_OF_USE.md), [Endo](docs/ENDODONTICS.md) and "
             "[reorientation](docs/VOLUME_REORIENTATION.md).\n"
         )
         (selected / "PRIVACY_POLICY.md").write_text("# Privacy\n\nEnglish only.\n")
+        (selected / "TERMS_OF_USE.md").write_text("# Terms of Use\n\nVersion 1.\n")
         (docs / "ENDODONTICS.md").write_text("# Endo\n\nReview source slices.\n")
         (docs / "VOLUME_REORIENTATION.md").write_text("# Reorientation\n\nReview the derived grid.\n")
         (docs / "CLINIC_IMPORT_OPTIONS.md").write_text("DO_NOT_PUBLISH_RESEARCH")
         (selected / "STATUS.md").write_text("DO_NOT_PUBLISH_RESEARCH")
         retained = {str(p.relative_to(self.site)): p.read_bytes()
                     for p in self.site.glob("*/*")
-                    if p.is_file() and p.parent.name not in ("cbct", "scripts")}
+                    if p.is_file() and p.parent.name not in ("cbct", "scripts")
+                    and p.suffix == ".md"}
         self.render("--source-root", str(sources), "--app", "cbct")
         dest = self.site / "cbct"
         self.assertEqual({p.name for p in dest.iterdir()}, {
-            "SUPPORT.md", "PRIVACY_POLICY.md", "ENDODONTICS.md", "VOLUME_REORIENTATION.md",
-            "index.html", "privacy.html", "endodontics.html", "volume-reorientation.html"})
+            "SUPPORT.md", "PRIVACY_POLICY.md", "TERMS_OF_USE.md", "ENDODONTICS.md", "VOLUME_REORIENTATION.md",
+            "index.html", "privacy.html", "terms.html", "endodontics.html", "volume-reorientation.html"})
         html = (dest / "index.html").read_text()
+        self.assertIn('href="terms.html">Terms</a>', html)
         self.assertIn('href="endodontics.html">Endo</a>', html)
         self.assertIn('href="volume-reorientation.html">reorientation</a>', html)
         manifest = json.loads((self.site / "source-sha256.json").read_text())
         self.assertEqual({key for key in manifest if key.startswith("cbct/")}, {
-            "cbct/SUPPORT.md", "cbct/PRIVACY_POLICY.md", "cbct/ENDODONTICS.md", "cbct/VOLUME_REORIENTATION.md"})
+            "cbct/SUPPORT.md", "cbct/PRIVACY_POLICY.md", "cbct/TERMS_OF_USE.md",
+            "cbct/ENDODONTICS.md", "cbct/VOLUME_REORIENTATION.md"})
         for relative, content in retained.items():
             self.assertEqual((self.site / relative).read_bytes(), content, relative)
         for p in dest.iterdir():
             self.assertNotIn("DO_NOT_PUBLISH_RESEARCH", p.read_text())
+
+    def test_enamel_refresh_publishes_important_information_and_updated_languages(self):
+        sources = Path(self.temporary.name) / "sources"
+        selected = sources / "DentalEducation"
+        resources = selected / "DentalEducation/Resources"
+        resources.mkdir(parents=True)
+        (selected / "SUPPORT.md").write_text(
+            "# Enamel support\n\nRead [Important Information](DentalEducation/Resources/ImportantInformation.md) "
+            "and [Privacy](PRIVACY.md).\n"
+        )
+        (selected / "PRIVACY.md").write_text("# Privacy Policy for Enamel\n\nDeveloper: Chris Gupta.\n")
+        (resources / "ImportantInformation.md").write_text("# Important Information about Enamel\n\nEducation only.\n")
+        self.render("--source-root", str(sources), "--app", "enamel")
+        dest = self.site / "enamel"
+        self.assertEqual({p.name for p in dest.iterdir()}, {
+            "SUPPORT.md", "PRIVACY_POLICY.md", "IMPORTANT_INFORMATION.md",
+            "index.html", "privacy.html", "terms.html"})
+        support_html = (dest / "index.html").read_text()
+        self.assertIn('href="terms.html">Important Information</a>', support_html)
+        self.assertIn('App support from Chris Gupta.', support_html)
+        self.assertNotIn('App support from Sansar Gupta.', support_html)
+        languages_html = (self.site / "languages.html").read_text()
+        self.assertIn("<strong>Enamel</strong> supports English only from version 2.0", languages_html)
+        self.assertNotIn("Easy3D Capture", languages_html)
 
     def test_toothform_refresh_exports_exact_notices_and_preserves_bytes(self):
         sources, selected, models = self.toothform_sources()

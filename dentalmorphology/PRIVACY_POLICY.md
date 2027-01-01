@@ -4,7 +4,7 @@ Last reviewed: December 31, 2026. This policy covers every version of ToothForm 
 
 **In short:** the app sends no data to the developer or to anyone else. Information leaves your device only when you share a picture or a link, open a web link, email support, or let Apple back up your device or share diagnostics.
 
-Developer: Sansar Gupta, an individual. Contact: sansargupta10@gmail.com. ToothForm is an independent educational project and is not connected with any dental practice; this policy covers no practice, patient or treatment.
+Developer: Chris Gupta, an individual. Contact: sansargupta10@gmail.com. ToothForm is an independent educational project and is not connected with any dental practice; this policy covers no practice, patient or treatment.
 
 ## Information ToothForm handles
 
@@ -48,7 +48,7 @@ Apple may share diagnostics and usage statistics according to your sharing setti
 
 ## Support and privacy requests
 
-Contact Sansar Gupta at sansargupta10@gmail.com. If you email us, we receive your email address, message, and any attachments you choose to send; your email provider and ours (Google, which may process it in the United States) also handle that correspondence. We use it only to respond and to investigate the issue, and delete it within two years of the last message unless the law requires us to keep it longer. Where the law asks for a legal basis, such as the GDPR, it is our legitimate interest in answering you and correcting the app. You may write to the same address to ask for access to the correspondence we hold, its correction or its deletion, or to object to its use, and you may complain to your data protection authority.
+Contact Chris Gupta at sansargupta10@gmail.com. If you email us, we receive your email address, message, and any attachments you choose to send; your email provider and ours (Google (Gmail), which may process it in the United States) also handle that correspondence. We use it only to respond and to investigate the issue, and delete it within 12 months of the last message unless the law requires us to keep it longer. Where the law asks for a legal basis, such as in the EEA or the UK under the GDPR, the developer is the controller and relies on the legitimate interest in answering you and correcting the app. You may write to the same address to ask for access to the correspondence we hold, its correction, restriction or deletion, or to object to its use, and you may complain to your data protection authority.
 
 Support is for help with the app. It gives no dental advice, and writing to it creates no dentist–patient relationship.
 

@@ -2,7 +2,7 @@
 
 Last updated: December 31, 2026
 
-Developer: Sansar Gupta
+Developer: Chris Gupta
 Contact: sansargupta10@gmail.com
 
 ## Data stays under your control
@@ -51,7 +51,7 @@ Exports may contain patient names, metadata, captions, or identifying details al
 
 The Open Dental CBCT Studio shortcut opens the app and requires device authentication. Additional Siri and Shortcuts actions open, search, and read bundled public guide topics. Only those public topics are indexed in Spotlight. Onscreen context describes the visible workspace category or guide topic. Patient names, identifiers, study pixels, measurements, annotations, review files, and filenames are not indexed or donated. These actions do not diagnose scans, select patients, change studies, or approve exports. Apple controls how Siri and Shortcuts process your requests under your device settings and Apple's privacy policy.
 
-Source and license links open external websites, whose operators may receive ordinary browser request data under their policies. Emailing support uses your chosen mail application. The developer receives information you choose to include in that message. Do not send patient data, identifiable screenshots, or full DICOM studies for ordinary support. Support messages are received in an email account hosted by Google (Gmail). They are used to respond and investigate reported problems, and deleted no later than 12 months after the matter is closed unless the law requires them to be kept longer. A message found to contain patient information is deleted, and the sender is told. Contact the email above to request access, correction, or deletion of correspondence we hold. The developer cannot retrieve or remotely delete studies or exports stored only on your device.
+Source and license links open external websites, whose operators may receive ordinary browser request data under their policies. Emailing support uses your chosen mail application. The developer receives information you choose to include in that message. Do not send patient data, identifiable screenshots, or full DICOM studies for ordinary support. Support messages are received in an email account hosted by Google (Gmail), which may process them in the United States. They are used to respond and investigate reported problems, and deleted no later than 12 months after the matter is closed unless the law requires them to be kept longer. A message found to contain patient information is deleted, and the sender is told. Where data protection law requires a legal basis (such as in the EEA or the UK), the developer acts as controller under the legitimate interest in answering your inquiry and fixing reported issues; you may contact the email above to request access, correction, restriction, or deletion of correspondence we hold, or to object to its use, and you may complain to your data protection authority. The developer cannot retrieve or remotely delete studies or exports stored only on your device.
 
 ## HIPAA and other health privacy laws
 
@@ -63,7 +63,7 @@ The app is not directed to children, and the developer does not knowingly collec
 
 ## Terms of Use
 
-The Terms of Use, available in the app under Privacy & Licenses, describe the permitted purpose of the app, prohibited uses and its limits. This privacy policy does not establish regulatory clearance.
+The Terms of Use, available in the app under Privacy & Licenses and online (https://sansar7.github.io/medical-app-support/cbct/terms.html), describe the permitted purpose of the app, prohibited uses and its limits. This privacy policy does not establish regulatory clearance.
 
 ## Apple diagnostics
 

@@ -22,7 +22,7 @@ Enamel is in English. It needs iOS or iPadOS 18, watchOS 11 or macOS 15, or late
 
 - An Apple Watch app runs the two-minute timer and taps your wrist when it is time to move on.
 - An app for the Mac, with its own menus and keyboard shortcuts, and a command to save a guide or your plan as a PDF.
-- A new Important Information page. Enamel asks you to accept it once, also when you update.
+- A new [Important Information](DentalEducation/Resources/ImportantInformation.md) page. Enamel asks you to accept it once, also when you update.
 - Guides use generic names for treatments, such as botulinum toxin. Searching for a brand name still finds them.
 - The brushing timer, saved guides and recovery checklists are easier to follow.
 - Clearer messages when something could not be saved or cleared.

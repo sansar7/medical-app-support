@@ -29,7 +29,7 @@ New in 3.0:
 
 Earlier versions: **2.1 (9)** and **2.0.1 (8)** show the second generation of the designed teeth and have the other features described below; **2.0 (7)** shows the first generation. Builds **1.0 (5)** and **1.0.1 (6)** showed micro-CT scan models from other sources, without the standard views, study tools and layer commands; their model notices are on the [licensing page](LICENSES.md).
 
-Email: **sansargupta10@gmail.com**. This address is for help with the app only. It gives no dental advice, second opinions or appointments.
+Contact Chris Gupta at **sansargupta10@gmail.com**. This address is for help with the app only. It gives no dental advice, second opinions or appointments.
 
 Supported platforms: iPhone and iPad with iOS/iPadOS 17 or newer, and Macs with Apple silicon (M-series) running macOS 14 or newer. Intel Macs are not supported.
 
@@ -42,7 +42,7 @@ This is the one place for them; since version 3.3 the app shows the same text at
 - **Education only.** ToothForm is for education only. It is not a medical device and is not intended for diagnosis, treatment planning, making restorations, guides or appliances, or any decision about a patient. Everything in it, including the biomimetic, occlusal and endodontic text, describes anatomy and is not treatment guidance.
 - **Independent project.** ToothForm is an independent educational project. It is not provided by, on behalf of or in connection with any dental practice, clinic, employer, school or professional organization. It is not a dental service or professional advice, and using it creates no dentist–patient or other professional relationship.
 - **Limits.** No dental anatomist has reviewed the teeth, landmarks or contacts, and the app may contain errors. Check anything important against authoritative references. The app is provided as is, under Apple's Standard End User License Agreement.
-- **Rights.** © 2026 Sansar Gupta. Titles and names of textbooks, journals and products belong to their owners, who have not endorsed ToothForm.
+- **Rights.** © 2026 Chris Gupta. Titles and names of textbooks, journals and products belong to their owners, who have not endorsed ToothForm.
 
 ## Exploring the atlas
 

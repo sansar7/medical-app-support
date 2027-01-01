@@ -12,7 +12,7 @@ Enamel has no account, no advertising, no tracking and no analytics, and it has 
 
 ## Which version this describes
 
-This policy describes the redesigned Enamel, the first version with a My plan tab. Earlier versions, including 1.5.2 (5), have fewer features and store less: saved and recent guides, one reminder, a last-visit date, the current brushing timer and preferences. Earlier versions could also show some interface text in other languages, using text bundled with the app or Apple's translation feature. The version described here is in English only and does not use translation. The Apple Watch app and the age range request described below are in version 2.2 and later.
+This policy describes the redesigned Enamel, the first version with a My plan tab. Earlier versions, including 1.5.2 (5), have fewer features and store less: saved and recent guides, one reminder, a last-visit date, the current brushing timer and preferences. Earlier versions could also show some interface text in other languages, using text bundled with the app or Apple's translation feature. The version described here is in English only and does not use translation. The Apple Watch app, the Important Information page (https://sansar7.github.io/medical-app-support/enamel/terms.html) and the age range request described below are in version 2.2 and later.
 
 ## What Enamel stores on your device
 
@@ -90,7 +90,7 @@ Apple may share diagnostics and usage statistics with developers according to yo
 
 ## Support and privacy requests
 
-Contact Chris Gupta at sansargupta10@gmail.com. The feedback form in Enamel only prepares a draft; nothing is sent until you send it from your own email app. If you email us, we receive your email address, message, and any attachments you choose to send; your email provider also handles that correspondence. We use it to respond and investigate the issue, and retain it only as long as needed for those purposes or applicable legal obligations. You may contact the same address to request access, correction, or deletion of correspondence we hold.
+Contact Chris Gupta at sansargupta10@gmail.com. The feedback form in Enamel only prepares a draft; nothing is sent until you send it from your own email app. If you email us, we receive your email address, message, and any attachments you choose to send; your email provider and ours, Google (Gmail), which may process messages in the United States, also handle that correspondence. We use it only to respond and investigate the issue, and delete it within 12 months of the last message unless the law requires keeping it longer. Where data protection law requires a legal basis, such as in the EEA or the UK, the developer is the controller and processes support correspondence under the legitimate interest in answering you and fixing the app; you may contact the same address to request access, correction, restriction, or deletion of correspondence we hold, or to object to its use, and you may complain to your data protection authority.
 
 Please do not send questions about your own care. The developer cannot answer them, and writing does not create a dentist-patient or other professional relationship. Do not send patient identifiers, identifiable clinical screenshots, scans, photographs, or medical records through ordinary support email or public GitHub issues. We cannot retrieve or remotely delete app data stored only on your device.
 
