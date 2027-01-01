@@ -1,8 +1,10 @@
 # ToothForm: Dental Anatomy 3D Privacy Policy
 
-Last reviewed: December 24, 2026. Nothing leaves your device, as before. Version 3.1 keeps three more things on it, described below.
+Last reviewed: December 31, 2026. This policy covers every version of ToothForm up to 3.3 and later ones until it is changed.
 
-Developer: Sansar Gupta. Contact: sansargupta10@gmail.com.
+**In short:** the app sends no data to the developer or to anyone else. Information leaves your device only when you share a picture or a link, open a web link, email support, or let Apple back up your device or share diagnostics.
+
+Developer: Sansar Gupta, an individual. Contact: sansargupta10@gmail.com. ToothForm is an independent educational project and is not connected with any dental practice; this policy covers no practice, patient or treatment.
 
 ## Information ToothForm handles
 
@@ -14,7 +16,7 @@ Since version 2.0 you can share a picture of the tooth on screen. The app makes 
 
 ## New in version 3.1
 
-Version 3.1 keeps three more things on your device, and nothing more leaves it.
+Since version 3.1 the app keeps three more things on your device and sends none of them anywhere.
 
 - **Open sections.** Which sections of a tooth's details you left open, so that they are open the next time.
 - **The last study.** So that you find a tooth as you left it, the system keeps with each of the app's windows which tooth it showed, the tissues shown and their opacity, the view, and whether occlusal contacts or a second tooth were shown. It stays on your device, says nothing about you, and is replaced as soon as the window shows something else. It goes when the window is closed for good or the app is removed.
@@ -46,7 +48,9 @@ Apple may share diagnostics and usage statistics according to your sharing setti
 
 ## Support and privacy requests
 
-Contact Sansar Gupta at sansargupta10@gmail.com. If you email us, we receive your email address, message, and any attachments you choose to send; your email provider also handles that correspondence. We use it to respond and investigate the issue, and retain it only as long as needed for those purposes or applicable legal obligations. You may contact the same address to request access, correction, or deletion of correspondence we hold.
+Contact Sansar Gupta at sansargupta10@gmail.com. If you email us, we receive your email address, message, and any attachments you choose to send; your email provider and ours (Google, which may process it in the United States) also handle that correspondence. We use it only to respond and to investigate the issue, and delete it within two years of the last message unless the law requires us to keep it longer. Where the law asks for a legal basis, such as the GDPR, it is our legitimate interest in answering you and correcting the app. You may write to the same address to ask for access to the correspondence we hold, its correction or its deletion, or to object to its use, and you may complain to your data protection authority.
+
+Support is for help with the app. It gives no dental advice, and writing to it creates no dentist–patient relationship.
 
 Do not send patient identifiers, identifiable clinical screenshots, scans, photographs, or medical records through ordinary support email or public GitHub issues. We cannot retrieve or remotely delete app data stored only on your device.
 

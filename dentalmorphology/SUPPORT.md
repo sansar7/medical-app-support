@@ -1,13 +1,18 @@
 # ToothForm: Dental Anatomy 3D Support
 
-Updated December 28, 2026. ToothForm: Dental Anatomy 3D (ToothForm) is an educational 3D tooth atlas for dental students. This page describes version **3.2 (13)**, which appears on the App Store once Apple has approved it. The app's display name and Mac application menu use **ToothForm**.
+Updated December 31, 2026. ToothForm: Dental Anatomy 3D (ToothForm) is an educational 3D tooth atlas for dental students. This page describes version **3.3 (14)**, which appears on the App Store once Apple has approved it. The app's display name and Mac application menu use **ToothForm**.
+
+New in 3.3, and described under **New in version 3.3** below:
+
+- One place for the disclosures, open-access references in place of course notes, and a simpler **Dimensions** table.
+- Fixes to choosing a cusp in **Bite**, to shared pictures, links and the tooth chart, and a smaller download.
+- The same 32 designed teeth as in 3.0 to 3.2.
 
 New in 3.2, and described under **New in version 3.2** below:
 
 - A tooth chart, **Go to Section**, a search for a tooth and a topic together, finer steps for a section's cut, and references filtered by tooth.
-- The same 32 designed teeth as in 3.0 and 3.1.
 
-On the Mac, 3.2 follows 2.1 on the App Store, so what is listed here for 3.1 and 3.0 is new there as well. On iPhone and iPad it follows **3.1.1 (12)**, which has the features of 3.1.
+On iPhone and iPad, 3.3 follows **3.2 (13)**. On the Mac it takes the place of 3.2, which was still in review, and follows **2.1 (9)**, so what is listed here for 3.2, 3.1 and 3.0 is new there as well.
 
 New in 3.1:
 
@@ -24,11 +29,20 @@ New in 3.0:
 
 Earlier versions: **2.1 (9)** and **2.0.1 (8)** show the second generation of the designed teeth and have the other features described below; **2.0 (7)** shows the first generation. Builds **1.0 (5)** and **1.0.1 (6)** showed micro-CT scan models from other sources, without the standard views, study tools and layer commands; their model notices are on the [licensing page](LICENSES.md).
 
-Email: **sansargupta10@gmail.com**
+Email: **sansargupta10@gmail.com**. This address is for help with the app only. It gives no dental advice, second opinions or appointments.
 
 Supported platforms: iPhone and iPad with iOS/iPadOS 17 or newer, and Macs with Apple silicon (M-series) running macOS 14 or newer. Intel Macs are not supported.
 
 For a problem report, include the app version and build, whether it is a developer-provided local build, device model, operating system version, the tooth you were viewing, and the steps that led to the issue. A screenshot can help. Do not send patient information.
+
+## Disclosures
+
+This is the one place for them; since version 3.3 the app shows the same text at the top of **Sources & credits**.
+
+- **Education only.** ToothForm is for education only. It is not a medical device and is not intended for diagnosis, treatment planning, making restorations, guides or appliances, or any decision about a patient. Everything in it, including the biomimetic, occlusal and endodontic text, describes anatomy and is not treatment guidance.
+- **Independent project.** ToothForm is an independent educational project. It is not provided by, on behalf of or in connection with any dental practice, clinic, employer, school or professional organization. It is not a dental service or professional advice, and using it creates no dentist–patient or other professional relationship.
+- **Limits.** No dental anatomist has reviewed the teeth, landmarks or contacts, and the app may contain errors. Check anything important against authoritative references. The app is provided as is, under Apple's Standard End User License Agreement.
+- **Rights.** © 2026 Sansar Gupta. Titles and names of textbooks, journals and products belong to their owners, who have not endorsed ToothForm.
 
 ## Exploring the atlas
 
@@ -56,9 +70,21 @@ These are in version 2.0 and later; everyday names and questions in the search c
 - **Tooth numbers.** A tooth's details list its Universal, FDI and Palmer numbers (Palmer as typed, for example UR6). Tap one, or use **Tooth Numbering** in the **More** menu (the button with three dots) or the Atlas menu, to choose the system that captions and menus use. The tooth chart has the same choice at its top. The app remembers this choice.
 - **Search and glossary.** The magnifier on the view of all teeth, **Search & Glossary…** in the More menu, and Command-F open a search of teeth, glossary terms and the anatomy text. Type a number in any system (30, FDI 46, LR6), a name ("upper wisdom teeth") or a question ("when does the upper first molar erupt"); Return opens the result when only one is meant. Since 3.2 you can also name a tooth and a topic together. With nothing typed it lists the glossary. In a tooth's anatomy text, terms underlined with dots open their definition.
 - **Sections.** **Sections**, in a tooth's details, shows the tooth cut along or across: choose the plane and move the slider to place the cut. A cut along the tooth starts through a root and its canal. The drawing names its sides and has a scale bar. It is a section of the designed model, not of a real tooth.
-- **Dimensions and development.** **Dimensions** lists the designed tooth's measurements beside two published tables (a carving dimension and a measured average with its range). **Development** lists typical ages of calcification, crown completion, eruption and root completion from one textbook table; other tables differ in places and people vary.
+- **Dimensions and development.** **Dimensions** lists the designed tooth's measurements beside a published table of extracted teeth, with each average and its range. Versions up to 3.2 also list a published carving dimension. **Development** lists typical ages of calcification, crown completion, eruption and root completion from one textbook table; other tables differ in places and people vary.
 - **Share a picture.** **Share Picture…** in the More menu (Shift-Command-E) makes a picture of the model as shown, with a caption beneath it that names the tooth and says it is a designed tooth. Share it, copy it (Shift-Command-C copies at once), or drag it out on a Mac. Choosing Save Image on iPhone or iPad asks once for permission to add pictures to your photo library.
 - **Presentation.** **Presentation** in the More menu (Shift-Command-P) fills the window with the model and turns it slowly. **Choose tooth** stays available, the pause button stops the turning, touching, dragging or zooming holds it for a moment, and **Done** or Escape ends the presentation. With Reduce Motion on, the model does not turn.
+
+## New in version 3.3
+
+- **Disclosures in one place.** What the app is for, who stands behind it, its limits and its rights stand together at the top of **Sources & credits**.
+- **Dimensions** compares the model with one published table of extracted teeth. The carving dimensions of earlier versions are gone, and two open-access publications replace the course notes among the references.
+- **Bite.** A tap on a contact of an opposing tooth now picks out the right cusp, also with the teeth closed or partly closed.
+- **Links and your last study** keep how far the bite is open and that all tissues are hidden.
+- **Tissue opacity at a glance.** While the section is closed, its heading shows small swatches of the tissues you have faded or hidden, where there is room.
+- **Tooth chart.** On short screens and with large text it opens at the tooth you are studying. On the Mac both arches stand side by side.
+- **Search and Go to Section** briefly tint the heading they lead to.
+- **Pictures.** **Share Picture** and **Copy Picture** wait until a tissue is shown, so that a picture is never empty. VoiceOver reads the caption of a picture and says whether it was copied.
+- Less work for the device in search, lighting and the moving bite, and a smaller app.
 
 ## New in version 3.2
 
@@ -101,7 +127,7 @@ Enamel and dentin colors and translucency are an illustrative rendering guided b
 
 Every device shows the teeth with light scattered inside enamel, dentin and pulp and with the gloss of wet enamel. The light inside the tissues was computed beforehand and is stored with the app for every tooth and every choice of layers. On every supported Mac, and on iPhones and iPads with an A13 chip or newer, the app also traces rays for the reflections by default, in the view of all teeth and in every tooth's study; a **Ray tracing** switch, below the arches in the view of all teeth and at the top in a tooth's study, turns that off and on. The standard view, which estimates what is reflected, is used on other devices and for see-through tissues, and returns automatically if ray tracing stops. On slower graphics the reflections are also estimated while the model moves and traced once it is still. The choice stays with the window until the app quits. With ray tracing on, a display that can show more than white (HDR, for example the display of a MacBook Pro or a recent iPhone Pro) shows the reflections of the lamps brighter than white; in Low Power Mode, or when the system asks for it, they stay at white.
 
-Anatomy summaries and canal-configuration percentages come from cited textbooks, university teaching resources and research studies. Percentages describe study populations, not a particular patient or the model. Sources & credits lists every reference and describes the models; textbook and course-note full texts and images are not bundled or offered for download.
+Anatomy summaries and canal-configuration percentages come from cited textbooks, university teaching resources and research studies. Percentages describe study populations, not a particular patient or the model. Sources & credits lists every reference and describes the models; the full texts and images of textbooks and lectures are not bundled or offered for download.
 
 ## Licensing and model notices
 
@@ -120,7 +146,7 @@ Every tooth can be chosen from a list, without using the 3D view. VoiceOver read
 - **A tooth takes a moment to appear**: detailed models load in the background the first time they are opened.
 - **No Ray tracing switch**: the device's graphics hardware does not support it (it needs an A13 chip or newer; versions up to 2.1 need an A17 Pro or M3 or newer); the standard view is used.
 - **Rendering was interrupted while the app was inactive**: the standard view remains available. After a temporary system refusal of ray-tracing work, ray tracing retries when the window can draw again, keeping the camera and the window's choice. If it reports a permanent failure, continue in the standard view and include the message in a report.
-- **Share Picture does nothing**: wait for the model to finish appearing and try again; a picture is made only of a model that is fully shown.
+- **Share Picture does nothing**: wait for the model to finish appearing and try again; a picture is made only of a model that is fully shown. With all tissues hidden, show one first.
 - **A side or shape looks wrong**: use Reset camera, confirm the tooth number, and read About this model. Include the tooth number and viewing angle in a report.
 
 ## Privacy
