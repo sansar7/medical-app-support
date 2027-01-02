@@ -75,21 +75,21 @@ class PublicationTests(unittest.TestCase):
 
     def test_selective_refresh_preserves_other_sources_and_manifest(self):
         sources = Path(self.temporary.name) / "sources"
-        selected = sources / "EasySTL"
+        selected = sources / "DentalCaseTracker"
         selected.mkdir(parents=True)
         (selected / "SUPPORT.md").write_text("# Updated help\n\nNew instructions.\n")
         (selected / "PRIVACY_POLICY.md").write_text("# Updated privacy\n\nLocal processing.\n")
         retained = {
             str(p.relative_to(self.site)): p.read_bytes()
-            for p in self.site.glob("*/*.md") if p.parent.name != "easy3d"
+            for p in self.site.glob("*/*.md") if p.parent.name != "casebook"
         }
-        self.render("--source-root", str(sources), "--app", "easy3d")
+        self.render("--source-root", str(sources), "--app", "casebook")
         for relative, content in retained.items():
             self.assertEqual((self.site / relative).read_bytes(), content, relative)
         manifest = json.loads((self.site / "source-sha256.json").read_text())
         for relative, expected in manifest.items():
             self.assertEqual(hashlib.sha256((self.site / relative).read_bytes()).hexdigest(), expected)
-        self.assertEqual((self.site / "easy3d/SUPPORT.md").read_bytes(), (selected / "SUPPORT.md").read_bytes())
+        self.assertEqual((self.site / "casebook/SUPPORT.md").read_bytes(), (selected / "SUPPORT.md").read_bytes())
 
     def test_render_is_deterministic_and_all_local_links_resolve(self):
         self.render()
